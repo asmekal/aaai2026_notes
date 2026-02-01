@@ -144,3 +144,12 @@
 - vibe approach on how to add reports/infographics
 
 ![](../photos_raw/organized/day4_jan23/PXL_20260123_040005752.jpg)
+
+---
+
+## E-commerce
+
+### Attribute-Aware Controlled Product Generation with LLMs for E-commerce
+- synthetic data generation method for digital products (like title/description/etc) but positioned as useful and cheap. not sure if it's very useful or vibe suggested scheme, didn't look too much into the paper
+
+![](../photos_raw/organized/day8_jan27/PXL_20260127_075509300.jpg)

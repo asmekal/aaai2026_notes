@@ -38,11 +38,6 @@
 
 ![](../photos_raw/organized/day7_jan26/PXL_20260126_043948135.jpg)
 
-### LLM Collaboration with Multi-Agent Reinforcement Learning
-- training multiagent with rl. move to other
-
-![](../photos_raw/organized/day5_jan24/PXL_20260124_040309949.jpg)
-
 ---
 
 ## Agent Memory & Planning
@@ -82,10 +77,6 @@
 
 ![](../photos_raw/organized/day6_jan25/PXL_20260125_052225081.jpg)
 
-### SAPO: Self-Adaptive Process Optimization Makes Small Reasoners Stronger
-
-![](../photos_raw/organized/day5_jan24/PXL_20260124_054216550.jpg)
-
 ### Verification-Guided Context Optimization for Tool Calling via Hierarchical LLMs-as-Editors
 - how to auto-tune system (upd docs/etc) to make tool calls fail (because of incorrect llm syntax) less - though claude is good at figuring things out so likely not very important
 
@@ -104,11 +95,6 @@
 - just an illustration that reasoning is bullshit and not really followed (several consequitive flaws lead to magically correct answer). shown for small models but for large should be similar. known result though
 
 ![](../photos_raw/organized/day8_jan27/PXL_20260127_025556607.jpg)
-
-### LongCat: From Mathematical Reasoning to Code: Generalization of Process Reward Models in Test-Time Scaling
-- how to do better with Process Model Rewards (rewards for how llm is thinking not for completion) - they study different setups (on opensource model though only) and suggest training with best-of-n is better if you have not too much compute. also they notice the llm learns to generalize from 1 task to others since it seems to learn thinking patterns instead of specific things for domain (their math vs coding setup demonstrates that)
-
-![](../photos_raw/organized/day6_jan25/PXL_20260125_052942384.jpg)
 
 ### Mind the Gap: The Divergence Between Human and LLM-Generated Tasks
 - poster on ai vs human generated tasks
@@ -135,18 +121,9 @@
 
 ![](../photos_raw/organized/day7_jan26/PXL_20260126_072342983.jpg)
 
-### Xtra-GPT: LLMs for Context-Aware and Controllable Academic Paper Revision...
-
-![](../photos_raw/organized/day7_jan26/PXL_20260126_072656689.jpg)
-
 ---
 
 ## Enterprise & Data Agents
-
-### SciDataMAS: LLM-Driven MAS for Scientific Data Management
-- retrieval system from db (biggest challenge was to structure it properly because data is messy in that lab). just for reference in other, not very insightful
-
-![](../photos_raw/organized/day4_jan23/PXL_20260123_053709068.jpg)
 
 ### Polaris: Multi Agentic System for Conversational Enterprise Analytics
 - (more) complex method which performs better on (more) complex queries to enterprice data. on simple queries everything works w/o much thought. ~vibe-coded with tuned prompts
@@ -182,11 +159,6 @@
 
 ## Creative Writing
 
-### RLMR: Reinforcement Learning with Mixed Rewards for Creative Writing
-- heuristic for reward weighting dynamically (reward for creative writing consists of 'adherence' and 'style' roughly - so they weight it on the fly depending on what's more important. results a bit better). might be reusable trick
-
-![](../photos_raw/organized/day6_jan25/PXL_20260125_053408680.jpg)
-
 ---
 
 ## Document Understanding
@@ -208,9 +180,32 @@
 
 ---
 
-## E-commerce
+## Other
 
-### Attribute-Aware Controlled Product Generation with LLMs for E-commerce
-- synthetic data generation method for digital products (like title/description/etc) but positioned as useful and cheap. not sure if it's very useful or vibe suggested scheme, didn't look too much into the paper
+### LLM Collaboration with Multi-Agent Reinforcement Learning
+- training multiagent with rl. move to other
 
-![](../photos_raw/organized/day8_jan27/PXL_20260127_075509300.jpg)
+![](../photos_raw/organized/day5_jan24/PXL_20260124_040309949.jpg)
+
+### SAPO: Self-Adaptive Process Optimization Makes Small Reasoners Stronger
+
+![](../photos_raw/organized/day5_jan24/PXL_20260124_054216550.jpg)
+
+### LongCat: From Mathematical Reasoning to Code: Generalization of Process Reward Models in Test-Time Scaling
+- how to do better with Process Model Rewards (rewards for how llm is thinking not for completion) - they study different setups (on opensource model though only) and suggest training with best-of-n is better if you have not too much compute. also they notice the llm learns to generalize from 1 task to others since it seems to learn thinking patterns instead of specific things for domain (their math vs coding setup demonstrates that)
+
+![](../photos_raw/organized/day6_jan25/PXL_20260125_052942384.jpg)
+
+### RLMR: Reinforcement Learning with Mixed Rewards for Creative Writing
+- heuristic for reward weighting dynamically (reward for creative writing consists of 'adherence' and 'style' roughly - so they weight it on the fly depending on what's more important. results a bit better). might be reusable trick
+
+![](../photos_raw/organized/day6_jan25/PXL_20260125_053408680.jpg)
+
+### Xtra-GPT: LLMs for Context-Aware and Controllable Academic Paper Revision...
+
+![](../photos_raw/organized/day7_jan26/PXL_20260126_072656689.jpg)
+
+### SciDataMAS: LLM-Driven MAS for Scientific Data Management
+- retrieval system from db (biggest challenge was to structure it properly because data is messy in that lab). just for reference in other, not very insightful
+
+![](../photos_raw/organized/day4_jan23/PXL_20260123_053709068.jpg)
