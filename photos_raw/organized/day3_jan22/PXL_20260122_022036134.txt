@@ -1,0 +1,12 @@
+SLIDE: Step 1: Offline Card Construction
+
+Event: AAAI 2026 Oral Presentation
+Affiliation: Tsinghua University & CASIA (slide 6/14)
+
+Key points:
+- Action Candidates: Visual Parsing (VP), System Analysis (SA), One-Step Thought (OST), Chain-of-Thought (CoT), Divide and Conquer (DC), Self-Reflection (SR)
+- Step 1 Thought Card Construction using MCTS with seed data (|Q| = 500)
+- Three phases: MCTS Exploration (collect correct solutions from small seed dataset), Optimal Path Selection (select optimal solution based on benefit and cost), Attribute Clustering (cluster questions with similar patterns to form the Card Library)
+- Results in Thought Cards C, |C| = 43
+
+The slide describes the first step of a method for constructing "thought cards" through MCTS exploration, optimal path selection, and attribute clustering to create a library of reasoning templates.

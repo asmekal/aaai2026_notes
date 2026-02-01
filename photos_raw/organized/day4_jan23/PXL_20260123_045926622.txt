@@ -1,0 +1,6 @@
+POSTER: DragNeXt: Rethinking Drag-Based Image Editing
+
+Poster Number: 798
+Affiliations: NUS (National University of Singapore)
+
+Summary: This poster presents DragNeXt, a method for drag-based image editing. The work includes propositions on Latent Region Optimization and Progressive Backward Self-Intervention techniques for improved drag-based manipulation of images.

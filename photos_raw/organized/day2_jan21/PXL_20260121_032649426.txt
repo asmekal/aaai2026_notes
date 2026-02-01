@@ -1,0 +1,22 @@
+SLIDE: Example: Delegation, Trust, and Theory of Mind
+
+Title: Example: Delegation, Trust, and Theory of Mind
+Section: Adversarial Attack on Agentic AI
+
+Key points:
+Scenario - Choosing Who Should Act:
+- At each round t, a system must decide: Delegate to {Human, LLM1, LLM2, Tool}
+- Each delegate produces an action or decision
+- The system observes task outcome and partial feedback
+
+Hidden Variables:
+- Trust state: latent reliability of each agent
+- Intent: whether the agent optimizes for the systems goal
+- Capability: context-dependent competence
+
+Bandit with Theory of Mind:
+- Each agent = an arm
+- Reward depends on: r_t = f(agent skill, intent, context)
+- Agent behavior changes in response to being trusted or ignored
+
+Summary: This slide presents a bandit framework for delegation decisions in agentic AI systems, incorporating theory of mind concepts where agent behavior adapts based on trust signals.

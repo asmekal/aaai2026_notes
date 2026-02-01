@@ -1,0 +1,10 @@
+SLIDE: Try Our Online AI Review
+
+Tools mentioned:
+- DeepReviewer & SafeReviewer
+- Online AI Review Demo
+- Upload PDF
+- Choose Reviewer
+- Real time review results
+
+Summary: This slide promotes an online AI review demo system featuring DeepReviewer and SafeReviewer tools that allow users to upload PDFs and receive real-time AI-generated review results.

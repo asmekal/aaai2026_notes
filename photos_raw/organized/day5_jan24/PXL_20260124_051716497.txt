@@ -1,0 +1,5 @@
+POSTER: ImagerySearch: Adaptive Test-Time Search for Video Generation Beyond Semantic Dependency Constraints
+
+Authors: Meng Wu, Jiezhi Zhu, Xuedian Feng, Chufan Chen, Chen Zhu, Bingze Song, Fengquan Mei, Jidong Wu, Guangcheng Zhu, Yao Peng
+
+Summary: ImagerySearch addresses performance degradation in video generation models on complex prompts through adaptive test-time search. The work introduces LDT-Bench, a benchmark of 2,810 high-semantic-distance concept pairs for testing long-distance prompt understanding, with visual analysis showing improved video generation quality.

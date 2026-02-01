@@ -1,0 +1,6 @@
+POSTER: MCIE: Multimodal LLM-Driven Complex Instruction Image Editing with Spatial Guidance
+
+Authors: Listed on poster (partially visible)
+Affiliations: Multiple institutions including Chinese Academy of Sciences
+
+Summary: MCIE presents a novel task of complex instruction-based image editing and the MCIE dataset comprising 90K samples with human expert filtering. The approach uses MCIE-E1, a model with spatial-aware cross-attention for instruction following and background-consistent cross-attention for preserving unedited areas.

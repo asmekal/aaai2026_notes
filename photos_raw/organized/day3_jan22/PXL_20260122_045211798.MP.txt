@@ -1,0 +1,6 @@
+POSTER: AStar: Boosting Multimodal Reasoning with Automated Structured Thinking
+
+Authors: Jinyang Wu, Mingkuan Feng, Guocheng Zhai, Shuai Zhang, Zheng Lian, et al.
+Affiliations: Department of Automation, BNRist, Tsinghua University; Institute of Automation, Chinese Academy of Sciences
+
+The poster presents AStar, a method for enhancing multimodal reasoning in large language models through automated structured thinking using "thought cards" - lightweight templates abstracted from prior samples that guide reasoning without expensive post-training or explicit search methods.

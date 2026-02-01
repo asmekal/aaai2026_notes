@@ -1,0 +1,13 @@
+SLIDE: Game-Theoretic View: Alignment as a Preference Game
+
+Title: Game-Theoretic View: Alignment as a Preference Game
+Section: Learning How to Optimize LLMs
+
+Key points:
+- Policies generate responses
+- Humans compare pairs of responses
+- This induces a preference relation between policies
+- Key challenge: Preferences can be noisy and non-transitive; cycles may exist (A > B > C > A)
+- Solution: Formulate learning as a two-player zero-sum game; seek a Nash equilibrium policy
+
+Summary: This slide frames LLM alignment as a game-theoretic problem where human preferences between responses are used to find Nash equilibrium policies, addressing the challenge of noisy and non-transitive preferences.

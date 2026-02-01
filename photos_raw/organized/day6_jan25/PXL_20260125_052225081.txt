@@ -1,0 +1,13 @@
+POSTER: AgentSwift: Efficient LLM Agent Design via Value-Guided Hierarchical Search
+
+Authors: Yu Li, Lehui Li, Zhihao Wu, Qingmin Liao, Jianye Hao, Kun Shao, Fengli Xu
+Affiliations: Department of Electronic Engineering, Tsinghua University; Huawei Noah's Ark Lab; Shandong University
+
+Conference: AAAI
+
+Key components:
+- Hierarchical Search Space: Agentic Workflow Level and Functional Component Level
+- Predictive Value Model with Pairwise Covering Array and Balanced Bayesian Sampling
+- Uncertainty-Guided MCTS with Hierarchical Expansion
+
+The paper addresses the challenge of automated agent design by proposing a value-guided hierarchical search framework that efficiently discovers optimal agent designs under evaluation budget constraints, achieving superior performance and efficiency on benchmarks like ALFWorld, SciWorld, MATH, and WebShop.

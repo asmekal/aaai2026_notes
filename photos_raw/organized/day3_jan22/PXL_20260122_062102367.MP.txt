@@ -1,0 +1,10 @@
+SLIDE: Problem Definition
+
+Key points:
+- Under-specified Domain: MDP A(m) parameterized by a vector m
+- RL student: Student state at t-th iteration; Measure performance on current subtask m; Evaluated return R(v,m)
+- Teacher: Select from a distribution of next subtasks
+- Curriculum learning problem: optimize teacher w.r.t. a fixed target task
+- Meta-curriculum learning problem: optimize teacher w.r.t. a distribution of target tasks
+
+The slide defines the curriculum learning problem for RL, distinguishing between optimizing for a fixed target task versus a distribution of target tasks.

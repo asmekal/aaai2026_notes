@@ -1,0 +1,20 @@
+SLIDE: AI Agents vs Agentic AI
+
+Title: AI Agents vs Agentic AI
+
+Key points:
+AI Agents (Specific Defined AI System):
+- Chatbot (Customer Service, Task-Specific)
+- Virtual Assistant (Alexa, Siri, Grok - General, Multi-Functional)
+- Personal Tutor, Data Analyst
+- Access Tools, MCP Specific Use-Cases
+- Concrete implementations, Specific use-cases, Deployed applications, Tool/MCP Focussed
+
+Agentic AI (AI Design Philosophy for Applications):
+- Autonomy: Self-Directed Action, Embedded Integrated Approach
+- Goal Oriented: Purpose-Driven, Autonomous Research Assistant
+- Adaptability: Observe, Learn, Adjust
+- Reasoning: Reason, Plan & Act, Self-Management System
+- Characteristics: Independent Decision-Making, Dynamic Goal Pursuit, Environment Awareness for Triggers, Emergent Behaviour, Approach-Focussed Design
+
+Summary: This slide distinguishes between AI Agents (specific task-focused systems like chatbots and virtual assistants) and Agentic AI (a design philosophy emphasizing autonomy, adaptability, goal-orientation, and reasoning capabilities).

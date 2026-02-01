@@ -1,0 +1,10 @@
+SLIDE: Multi-Agent Video Recommenders: Evolution, Patterns, and Open Challenges
+
+Authors: Srividhya Ranganathan, Abhilash Chennamallesara, Anushree Sinha, Debanshu Das
+
+Sections visible:
+- The Paradigm Shift
+- Open Challenges & Future Directions
+- Taxonomy of Collaborative Patterns
+
+Summary: This slide presents an overview of multi-agent video recommender systems, discussing the paradigm shift from traditional approaches, open challenges and future research directions, and a taxonomy of collaborative patterns between agents.

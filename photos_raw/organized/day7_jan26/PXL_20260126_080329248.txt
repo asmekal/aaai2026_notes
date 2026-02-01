@@ -1,0 +1,9 @@
+SLIDE: Regression to the Mean
+
+Visual: A Jupiter-like planet labeled "LLM" at center, with many arrows pointing toward it from all directions, illustrating the concept of regression to the mean.
+
+Note: "Try it yourself: Moises Lopez Colon's city4dmoc at Devpost"
+
+Conference: AAAI AI4Research (Singapore Expo, Garnet 214)
+
+Summary: This slide illustrates the concept of "regression to the mean" in the context of LLMs, using a visual metaphor of arrows converging toward a central LLM planet.

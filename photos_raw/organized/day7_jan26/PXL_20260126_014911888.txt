@@ -1,0 +1,8 @@
+SLIDE: Overview
+
+Title: The research cycle for experimental science disciplines
+
+Flow diagram showing stages:
+literature survey -> idea generation -> project design -> experimentation -> write up -> peer review -> social impact
+
+Summary: This slide presents an overview of the research cycle for experimental sciences, illustrating the sequential stages from literature survey through idea generation, project design, experimentation, writing, peer review, and ultimately social impact.

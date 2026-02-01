@@ -1,0 +1,38 @@
+POSTER: Attribute-Aware Controlled Product Generation with LLMs for E-commerce
+
+Authors: Virginia Negri, Victor Martinez Gomez, Sergio A. Balanya, Subburam Rajaram
+Affiliations: Amazon Spain, Amazon Germany
+Organization: Amazon Science
+Event: RSD Workshop @ AAAI '25
+Contact: vgngr@amazon.es, victorg.stabalanya@amazon.es, subbura@amazon.de
+
+Introduction:
+- Foundation models increasingly rely on synthetic data to extend training corpora, address data scarcity, and navigate privacy requirements
+- However, synthetic data introduces risks including bias amplification, quality degradation, and model collapse, necessitating responsible generation frameworks with built-in governance mechanisms
+- In e-commerce, high-quality product information powers critical features like search and recommendations, yet major retailers face persistent data quality challenges, with content quality assurance costing an average of $12.9M annually
+- The framework generates complete, coherent product information for up to 3 orders of magnitude cheaper than human labeled data, enabling regeneration of large-scale datasets like MAVE (2.2M products) for approximately $4,800
+
+Generation Framework:
+- A product p comprises structured attributes S(p) (key-value pairs like {color: "red", size: "medium"}) and text fields T(p) (title, description, features)
+- Three generation strategies: Positive (p = 50%), Negative (n = 25%), Underspec (u = 25%)
+- Implementation: Uses Claude Haiku for Value Provider and Generation LLMs, and sentence-transformers for semantic similarity
+
+Built-in Governance Mechanisms:
+- Traceable Generation
+- Brand Anonymization
+- Controlled Distributions
+- Semantic Validation
+
+Experimental Setup:
+- Dataset: MAVE - 2.2 million products across 1,267 categories. Sampled 2,000 products from the top 200 categories
+- Human evaluators: expert annotators (5+ years e-commerce experience) evaluated all dimensions except utility and hybrid
+- Tested models using LLAMA-70-Base (L), comparing zero-shot, original
+
+Generation Examples and Results shown with metrics for Fidelity, Attribute Coherence, Consistency, Category Density, Automated Fidelity, and other measures.
+
+Key Findings & Conclusion:
+- Evaluation demonstrates that responsible synthetic data generation can effectively address data scarcity while maintaining trustworthiness
+- Synthetic Performance Comparable to Real: Models trained on synthetic data alone achieve 60.9% accuracy on attribute extraction, comparable to real data performance (60.9%)
+- Massive Cost Reduction: Generation costs 0.0025 per product versus 2.00+ for human annotation. The complete MAVE dataset (2.2M products) can be regenerated for $4,800 rather than millions, democratizing access to large-scale training data
+
+Summary: This Amazon research presents a framework for generating synthetic e-commerce product data using LLMs with built-in governance mechanisms, achieving comparable quality to human-annotated data at 0.0025 per product versus $2.00+ for human annotation, enabling regeneration of large datasets like MAVE for $4,800.

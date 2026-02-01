@@ -1,0 +1,12 @@
+POSTER: RLMR: Reinforcement Learning with Mixed Rewards for Creative Writing
+
+Authors: JianXing Liao, Tian Zhang, Xiao Feng, Yusong Zhang, Haoyu Wang, Bosi Wen, Ziying Wang, Runshi Shi
+Affiliations: Tencent Hunyuan Team, Tsinghua University, Peking University
+
+Key methodology:
+- Dual Reward Signal Integration: Writing Reward Model for subjective quality assessment and Constrain Verification Model for objective adherence
+- Writing Reward Model captures creative features including literary expression, coherent logic, and suitable information depth
+- Constrain Verification Model employs a binary verification approach to identify violations
+- Penalty Reward: Samples violating constraints receive negative advantage in GRPO
+
+The paper proposes RLMR, a reinforcement learning approach with mixed rewards that balances creative writing quality with constraint adherence, achieving higher satisfaction rates while preserving creative quality.

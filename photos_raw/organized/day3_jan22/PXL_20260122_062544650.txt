@@ -1,0 +1,12 @@
+SLIDE: *What* to Learn
+
+Presenter: Peter Stone (UTAustin, SonyAI)
+Talk: From "How" to "What" to Learn (slide 17)
+
+Key points:
+- Sometimes the agent's task is too hard or the "world" is too big
+- Sometimes the agent's future tasks are unknown (highlighted)
+- Sometimes there are other agents in the environment
+- Sometimes humans react to the agent's actions
+
+The slide discusses scenarios where determining what an agent should learn becomes challenging, particularly when future tasks are unknown or the environment includes other agents and humans.

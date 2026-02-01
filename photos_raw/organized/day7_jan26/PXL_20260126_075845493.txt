@@ -1,0 +1,13 @@
+SLIDE: Research Too Fast?
+
+Key points - We have our own age of accelerations for research:
+1. arXiv - "kiasu" (Chinese/Japanese characters shown)
+2. GitHub / Jupyter Notebook
+3. Shared Tasks
+4. Metrics and Loss Tuning
+
+Image credit: Recursion Pharmaceuticals
+
+Conference: AAAI AI4Research (Singapore Expo, Garnet 214)
+
+Summary: This slide discusses the acceleration of research through tools like arXiv, GitHub/Jupyter Notebooks, shared tasks, and metrics/loss tuning, questioning whether research is moving too fast.

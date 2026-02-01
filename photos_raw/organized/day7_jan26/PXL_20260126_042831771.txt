@@ -1,0 +1,8 @@
+SLIDE: Summary
+
+Key points:
+- We demonstrated that execution grounding is feasible: automated executor can now implement a substantial number of open-ended ideas.
+- The automated execution feedback can already guide evolutionary search to find more effective ideas (including both hyper-parameter and algorithmic ideas).
+- RL with execution reward can reproduce the typical pass@1 training curve of RLVR, but pass@k doesn't go up, because models converged on a few easy ideas.
+
+Summary: This summary slide concludes that automated execution grounding is feasible for implementing open-ended ideas, execution feedback can guide evolutionary search effectively, though RL with execution reward shows limitations in idea diversity.

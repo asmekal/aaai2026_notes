@@ -1,0 +1,226 @@
+# Friday, Jan 23 - Poster Todo List
+
+**Total papers: 211**
+
+---
+
+## Hall 2
+
+- [ ] Board 7: Self-Correction Distillation for Structured Data Question Answering
+- [ ] Board 43: Towards Better Code Understanding in Decoder-Only Models with Contrastive Learning
+- [ ] Board 49: A Multi-Agent LLM Framework for Multi-Domain LowResource In-Context NER via Knowledge Retrieval, Disambiguation and Reflective Analysis
+- [ ] Board 55: Confidence-Guided Stepwise Model Routing for CostEfficient Reasoning
+- [ ] Board 57: Toward Better EHR Reasoning in LLMs: Reinforcement Learning with Expert Attention Guidance
+- [ ] Board 58: Thinking Forward and Backward: Multi-Objective Reinforcement Learning for Retrieval-Augmented Reasoning
+- [ ] Board 61: Eliciting Chain-of-Thought in Base LLMs via GradientBased Representation Optimization
+- [ ] Board 62: Efficient Transcoder Adaptation for Fine-Tuned Models: Revealing Medical Reasoning Mechanisms in Large Language Models
+- [ ] Board 66: Let’s Think with Images Efficiently! An Interleaved-Modal Chain-of-Thought Reasoning Framework with Dynamic and Precise Visual Thoughts
+- [ ] Board 68: Is Your (Reasoning) Multimodal Language Model Vulnerable Toward Distractions?
+- [ ] Board 69: MetaAct-RL: Training Language Models for Reasoning Through Meta-Action-Based Reinforcement Learning
+- [ ] Board 100: MoMoREC: A Multi-agent Motivation Generation Framework for Residual Semantic ID-Aware Recommendation
+- [ ] Board 105: Stepwise Contrastive Reasoning for Retrieval-Augmented Generation over Knowledge Graphs
+- [ ] Board 111: AnoStyler: Text-Driven Localized Anomaly Generation via Lightweight Style Transfer
+- [ ] Board 134: OR-R1: Automating Modeling and Solving of Operations Research Optimization Problem via Test-Time Reinforcement Learning
+- [ ] Board 159: Introducing Visual Scenes and Reasoning: A More Realistic Benchmark for Spoken Language Understanding
+- [ ] Board 160: MIRAGE: Scaling Test-Time Inference with Parallel Graph-Retrieval-Augmented Reasoning Chains
+- [ ] Board 161: Learning to Generate and Extract: A Multi-Agent Collaboration Framework for Zero-Shot Document-Level Event Arguments Extraction
+- [ ] Board 165: GRAM-R²: Self-Training Generative Foundation Reward Models for Reward Reasoning
+- [ ] Board 167: LLMdoctor: Token-Level Flow-Guided Preference Optimization for Efficient Test-Time Alignment of Large Language Models
+- [ ] Board 169: OncoCoT: A Temporal-causal Chain-of-Thought Dataset for Oncologic Decision-Making
+- [ ] Board 171: Light-IF: Endowing LLMs with Generalizable Reasoning via Preview and Self-Checking for Complex Instruction Following
+- [ ] Board 210: VFCionX: Bridging Large and Small Models for Robust Vulnerability-Fixing Commit Identification
+- [ ] Board 231: Dimension-Aware Active Annotation for Aesthetic Perception via Multi-Agent Human–AI Collaboration
+- [ ] Board 234: RAGAR: Retrieval Augmented Personalized Image Generation Guided by Recommendation
+- [ ] Board 238: TOP-RL: Task-Optimized Progressive Token Pruning with Reinforcement Learning for Vision Language Models
+- [ ] Board 245: ViG-RAG: Video-aware Graph Retrieval-Augmented Generation via Temporal and Semantic Hybrid Reasoning
+- [ ] Board 252: Uncovering Pretraining Code in LLMs: A Syntax-Aware Attribution Approach
+- [ ] Board 253: DeCoRL: Decoupling Reasoning Chains via Parallel SubStep Generation and Cascaded Reinforcement for Interpretable and Scalable RLHF
+- [ ] Board 254: Efficient Reasoning for Large Reasoning Language Models via Certainty-Guided Reflection Suppression
+- [ ] Board 255: AgentCDM: Enhancing Multi-Agent Collaborative Decision-Making via ACH-Inspired Structured Reasoning
+- [ ] Board 260: ToC: Tree-of-Claims Search with Multi-Agent Language Models
+- [ ] Board 266: Schema-Guided Event Reasoning: A Plug-and-Play Event Reasoning Framework Based on Large Language Models
+- [ ] Board 267: Learning to Cluster Rare Cell Types: Implicit Semantic Data Augmentation for Spatial Multi-modal Omics Analysis Textual Self-Attention Network: Test-Time Preference Optimization Through Textual Gradient-Based Attention
+- [ ] Board 272: Multimodal DeepResearcher: Generating Text-Chart Interleaved Reports from Scratch with Agentic Framework
+- [ ] Board 273: Themis: Automated Constraint-Aware Test Synthesis Framework for Code Reinforcement Learning
+- [ ] Board 274: SCIR: A Self-Correcting Iterative Refinement Framework for Enhanced Information Extraction Based on Schema
+- [ ] Board 275: Bias-Restrained Prefix Representation Finetuning for Mathematical Reasoning
+- [ ] Board 278: CGMIS: Concept-Graph Based Multi-Hop Instructions Synthesis for Enhancing Long-Context Reasoning
+- [ ] Board 280: Efficient Hallucination Detection: Adaptive Bayesian Estimation of Semantic Entropy with Guided Semantic Exploration
+- [ ] Board 285: Scope Delineation Before Localization: A Two-Stage Framework for Enhancing Failure Attribution in MultiAgent Systems
+- [ ] Board 288: LogicCat: A Chain-of-Thought Text-to-SQL Benchmark for Complex Reasoning
+- [ ] Board 289: From Imitation to Discrimination: Toward a Generalized Curriculum Advantage Mechanism Enhancing CrossDomain Reasoning Tasks
+- [ ] Board 294: NeSTR: A Neuro-Symbolic Abductive Framework for Temporal Reasoning in Large Language Models
+- [ ] Board 295: Mitigating Content Effects on Reasoning in Language Models Through Fine-Grained Activation Steering
+- [ ] Board 299: CounterBench: Evaluating and Improving Counterfactual Reasoning in Large Language Models
+- [ ] Board 302: DeepPhy: Benchmarking Agentic VLMs on Physical Reasoning
+- [ ] Board 303: GUI-G²: Gaussian Reward Modeling for GUI Grounding
+- [ ] Board 308: PRIME: Planning and Retrieval-Integrated Memory for Enhanced Reasoning
+- [ ] Board 315: Multimodal Table Understanding with Difficulty-aware Reinforcement Learning
+- [ ] Board 318: RAG-Enhanced Collaborative LLM Agents for Drug Discovery
+- [ ] Board 342: Mind the Third Eye! Benchmarking Privacy Awareness in MLLM-powered Smartphone Agents
+- [ ] Board 344: An Epistemic Perspective on Agent Awareness
+- [ ] Board 366: Causal Reward Adjustment: Mitigating Reward Hacking in External Reasoning via Backdoor Correction
+- [ ] Board 367: Rethinking the Sampling Criteria in Reinforcement Learning for LLM Reasoning: A Competence-Difficulty Alignment Perspective
+- [ ] Board 383: Reasoning Transfer for an Extremely Low-Resource and Endangered Language: Bridging Languages Through Sample-Efficient Language Understanding
+- [ ] Board 387: FinMathBench: A Formula-Driven Benchmark for Evaluating LLMs’ Math Reasoning Capabilities in Finance
+- [ ] Board 390: ENCORE: Entropy-guided Reward Composition for Multihead Safety Reward Models
+- [ ] Board 394: RefRea: Reference-Guided Reasoning with Meta-Cognition for Accurate Language Model Agents
+- [ ] Board 395: Promoting Efficient Reasoning with Verifiable Stepwise Reward
+- [ ] Board 400: Automatic Reviewing with Heterogeneous Graph Reasoning over LLM-Simulated Reviewer-Author Debates
+- [ ] Board 402: AdaMCoT: Rethinking Cross-Lingual Factual Reasoning Through Adaptive Multilingual Chain-of-Thought
+- [ ] Board 407: Towards Effective Code-Integrated Reasoning
+- [ ] Board 409: CAMA: Enhancing Mathematical Reasoning in Large Language Models with Causal Knowledge
+- [ ] Board 413: MCP-AgentBench: Evaluating Real-World Language Agent Performance with MCP-Mediated Tools
+- [ ] Board 414: Extracting Events Like Code: A Multi-Agent Programming Framework for Zero-Shot Event Extraction
+- [ ] Board 419: Collaborative LLM Numerical Reasoning with Local Data Protection
+- [ ] Board 421: BLM-Guard: Explainable Multimodal Ad Moderation with Chain-of-Thought and Policy-Aligned Rewards
+- [ ] Board 427: SPAN: Benchmarking and Improving Cross-Calendar Temporal Reasoning of Large Language Models
+- [ ] Board 431: Reason2Attack: Jailbreaking Text-to-Image Models via LLM Reasoning
+- [ ] Board 442: Beyond World Models: Rethinking Understanding in AI Models
+
+## Hall 3
+
+- [ ] Board 449: More than Irrational: Modeling Belief-Biased Agents
+- [ ] Board 450: EcoAgent: An Efficient Device-Cloud Collaborative MultiAgent Framework for Mobile Automation
+- [ ] Board 454: An LLM-based Simulation Framework for Embodied Conversational Agents in Psychological Counseling
+- [ ] Board 455: Dynamic Agent Grouping ECBS: Scaling Windowed Multi-Agent Path Finding with Completeness Guarantees
+- [ ] Board 457: Robust Multiagent Combinatorial Path Finding
+- [ ] Board 458: AcoustoReinforce: Multi-Particle Acoustophoretic Path Planning with Deep Reinforcement Learning
+- [ ] Board 459: Mobile-Agent-RAG: Driving Smart Multi-Agent Coordination with Contextual Knowledge Empowerment for Long-Horizon Mobile Automation
+- [ ] Board 461: Achieving Equilibrium Under Utility Heterogeneity: An Agent-Attention Framework for Multi-Agent MultiObjective Reinforcement Learning
+- [ ] Board 462: CAMAR: Continuous Actions Multi-Agent Routing
+- [ ] Board 471: Potential Outcome Rankings for Counterfactual Decision Making
+- [ ] Board 477: MvP-ECR: Multi-Perspective Emotion-Cause Reasoning for Empathetic Dialogue
+- [ ] Board 478: MASP: Multi-Aspect Guided Emotion Reasoning with Soft Prompt Tuning In Vision-Language Models
+- [ ] Board 484: VRAgent-R1: Boosting Video Recommendation with MLLM-based Agents via Reinforcement Learning
+- [ ] Board 485: Unveiling the Landscape of Clinical Depression Assessment: From Behavioral Signatures to Psychiatric Reasoning
+- [ ] Board 486: Plot'n Polish: Zero-Shot Story Visualization and Disentangled Editing with Text-to-Image Diffusion Models
+- [ ] Board 488: U2UData+: A Scalable Swarm UAVs Autonomous Flight Dataset for Embodied Long-horizon Tasks
+- [ ] Board 496: Consensus-Driven Multi-Agent Cognitive Reasoning for Enhancing the Emotional Intelligence of Large Language Models
+- [ ] Board 499: EEG Agent: A Unified Framework for Automated EEG Analysis Using Large Language Models
+- [ ] Board 515: Mitigating Length Bias in RLHF Through a Causal Lens
+- [ ] Board 531: NL2CA: Auto-formalizing Cognitive Decision-Making from Natural Language Using an Unsupervised CriticNL2LTL Framework
+- [ ] Board 532: Hypothesis-Driven Reasoning for Large Language Models
+- [ ] Board 534: Targeting in Multi-Criteria Decision Making
+- [ ] Board 537: MTRL-CG: Multi-Task Reinforcement Learning Method with Spectral Clustering-Based Task Grouping
+- [ ] Board 547: Think, Speak, Decide: Language-Augmented Multi-Agent Reinforcement Learning for Economic Decision-Making
+- [ ] Board 548: Emergent Fast-Slow Dynamics in Multi-Agent Q-Learning for Networked Stochastic Games
+- [ ] Board 549: Concept-RuleNet: Grounded Multi-Agent Neurosymbolic Reasoning in Vision Language Models
+- [ ] Board 551: Graph Attention-Guided Search for Dense Multi-Agent Pathfinding
+- [ ] Board 552: Efficient Multiagent Planning via Shared Action Suggestions
+- [ ] Board 553: Symbolic Planning and Multi-Agent Path Finding in Extremely Dense Environments with Unassigned Agents
+- [ ] Board 554: GUI-Eyes: Tool-Augmented Perception for Visual Grounding in GUI Agents
+- [ ] Board 555: Tapas Are Free! Training-Free Adaptation of Programmatic Agents via LLM-Guided Program Synthesis in Dynamic Environments
+- [ ] Board 556: RetouchAgent: Towards Interactive and Explainable Image Retouching with MLLM Agents
+- [ ] Board 558: Reasoning Shapes Alignment: Investigating Cultural Alignment in Large Reasoning Models with Cultural Norms A Graph-Theoretical Perspective on Law Design for Multiagent Systems
+- [ ] Board 559: Adaptive Theory of Mind for LLM-based Multi-Agent Coordination
+- [ ] Board 560: HiveMind: Contribution-Guided Online Prompt Optimization of LLM Multi-Agent Systems
+- [ ] Board 561: S-DAG: A Subject-Based Directed Acyclic Graph for Multi-Agent Heterogeneous Reasoning
+- [ ] Board 562: WRitEer: A Multi-Objective, Preference-Driven MultiAgent Framework for Human-Like Advanced Text Generation
+- [ ] Board 563: iMAD: Intelligent Multi-Agent Debate for Efficient and Accurate LLM Inference
+- [ ] Board 567: SafeSieve: From Heuristics to Experience in Progressive Pruning for LLM-based Multi-Agent Communication
+- [ ] Board 568: Multi-Agent Corridor Reasoning for Multi-Agent Path Finding
+- [ ] Board 569: Spatially Grouped Curriculum Learning for Multi-Agent Path Finding
+- [ ] Board 572: Learning to Deliberate: Meta-policy Collaboration for Agentic LLMs with Multi-agent Reinforcement Learning
+- [ ] Board 573: Unreal-MAP: Unreal-Engine-Based General Platform for Multi-agent Reinforcement Learning
+- [ ] Board 574: DRAFT-RL: Multi-Agent Chain-of-Draft Reasoning for Reinforcement Learning-Enhanced LLMs
+- [ ] Board 576: LAMIC: Layout-Aware Multi-Image Composition via Scalability of Multimodal Diffusion Transformer
+- [ ] Board 593: HiVA: Self-organized Hierarchical Variable Agent via Goal-driven Semantic-Topological Evolution
+- [ ] Board 602: ARCHE: A Novel Task to Evaluate LLMs on Latent Reasoning Chain Extraction
+- [ ] Board 607: CyC3D: Fine-grained Controllable 3D Generation via Cycle Consistency Regularization
+- [ ] Board 609: SmartAgent: Chain-of-User-Thought for Embodied Personalized Agent in Cyber World
+- [ ] Board 629: Explaining Decentralized Multi-Agent Reinforcement Learning Policies
+- [ ] Board 657: InterCoser: Interactive 3D Character Creation with Disentangled Fine-Grained Features
+- [ ] Board 665: FlashVideo: Flowing Fidelity to Detail for Efficient HighResolution Video Generation
+- [ ] Board 684: Pb4U-GNet: Resolution-Adaptive Garment Simulation via Propagation-before-Update Graph Network
+- [ ] Board 687: Folding Puzzles: Can Multimodal Large Language Models Perform Spatial Reasoning?
+- [ ] Board 688: RPGen: Robust and Differentially Private Synthetic Image Generation
+- [ ] Board 757: Relation-R1: Progressively Cognitive Chain-of-Thought Guided Reinforcement Learning for Unified Relation Comprehension
+- [ ] Board 764: SAGA: Learning Signal-Aligned Distributions for Improved Text-to-Image Generation
+- [ ] Board 789: MAGIC: Mastering Physical Adversarial Generation in Context Through Collaborative LLM Agents
+- [ ] Board 794: VideoSeg-R1:Reasoning Video Object Segmentation via Reinforcement Learning
+- [ ] Board 798: DragNeXt: Rethinking Drag-Based Image Editing
+- [ ] Board 812: RefAdGen: High-Fidelity Advertising Image Generation
+- [ ] Board 883: CorrectAD: A Self-Correcting Agentic System to Improve End-to-end Planning in Autonomous Driving
+- [ ] Board 884: Open-World 3D Scene Graph Generation for RetrievalAugmented Reasoning
+- [ ] Board 896: AD-FM: Multimodal LLMs for Anomaly Detection via Multi-Stage Reasoning and Fine-Grained Reward Optimization
+- [ ] Board 907: Bidirectional Noise Injection: Enhancing Diffusion Models via Coordinated Input-Output Perturbation Think Before You Segment: An Object-aware Reasoning Agent for Referring Audio-Visual Segmentation
+- [ ] Board 910: DriveFlow: Rectified Flow Adaptation for Robust 3D Object Detection in Autonomous Driving
+- [ ] Board 917: Object Fusion via Diffusion Time-step for Customized Image Editing with Single Example
+- [ ] Board 926: EHL*: Memory-Budgeted Indexing for Ultrafast Optimal Euclidean Pathfinding
+- [ ] Board 932: CRAF: A Clinical Reasoning-Adaptive Framework via Reinforcement Learning for Similar Case Retrieval
+- [ ] Board 948: Priority-Based Graph-Enhanced Reinforcement Learning for Robust Analog Circuit Optimization
+- [ ] Board 950: Beyond Single-Step Updates: Reinforcement Learning of Heuristics with Limited-Horizon Search
+- [ ] Board 957: UCPO: A Universal Constrained Combinatorial Optimization Method via Preference Optimization
+- [ ] Board 968: MeshA*: Efficient Path Planning with Motion Primitives
+- [ ] Board 986: MIRA: Evaluating Multimodal AI on Complex Clinical Reasoning in Interventional Radiology
+- [ ] Board 990: Decompose and Conquer: Compositional Reasoning for Zero-Shot Temporal Action Localization
+- [ ] Board 993: ReCAD: Reinforcement Learning Enhanced Parametric CAD Model Generation with Vision-Language Models
+- [ ] Board 998: Sonic4D: Spatial Audio Generation for Immersive 4D Scene Exploration
+- [ ] Board 999: NeuS-QA: Grounding Long-Form Video Understanding in Temporal Logic and Neuro-Symbolic Reasoning
+- [ ] Board 1002: FantasyTalking2: Timestep-Layer Adaptive Preference Optimization for Audio-Driven Portrait Animation
+- [ ] Board 1004: OpenDriveVLA: Towards End-to-end Autonomous Driving with Large Vision Language Action Model
+- [ ] Board 1005: RemoteReasoner: Towards Unifying Geospatial Reasoning Workflow
+
+## Hall 4
+
+- [ ] Board 1020: MMhops-R1: Multimodal Multi-hop Reasoning
+- [ ] Board 1028: Socrates or Smartypants: Testing Logic Reasoning Capabilities of Large Language Models with Logic Programming-Based Test Oracles
+- [ ] Board 1031: SpatialLogic-Bench: A Diagnostic Benchmark for TaskOriented Spatiotemporal Reasoning
+- [ ] Board 1033: Foundations of Formal Reasoning over Knowledge Bases Combining Symbolic and Sub-Symbolic Knowledge
+- [ ] Board 1090: On the Edge of Core (Non-)Emptiness: An Automated Reasoning Approach to Approval-Based Multi-Winner Voting
+- [ ] Board 1109: AdaCuRL: Adaptive Curriculum Reinforcement Learning with Invalid Sample Mitigation and Historical Revisiting
+- [ ] Board 1179: ProBench: Benchmarking GUI Agents with Accurate Process Information
+- [ ] Board 1186: CHDP: Cooperative Hybrid Diffusion Policies for Reinforcement Learning in Parameterized Action Space
+- [ ] Board 1187: Goal-Oriented Time-Series Forecasting: Foundation Framework Design
+- [ ] Board 1200: Efficient Reinforcement Learning for Zero-Shot Coordination in Evolving Games
+- [ ] Board 1211: Unsupervised Combinatorial Probabilistic Reasoning: Probabilistic Coin Change Problem
+- [ ] Board 1215: PKR-QA: A Benchmark for Procedural Knowledge Reasoning with Knowledge Module Learning
+- [ ] Board 1228: Conformal Constrained Policy Optimization for CostEffective LLM Agents
+- [ ] Board 1242: MoCHA: Advanced Vision-Language Reasoning with MoE Connector and Hierarchical Group Attention
+- [ ] Board 1251: A Differential Perspective on Distributional Reinforcement Learning
+- [ ] Board 1257: FinMMDocR: Benchmarking Financial Multimodal Reasoning with Scenario Awareness, Document Understanding, and Multi-Step Computation
+- [ ] Board 1270: MARLIN: Multi-Agent Reinforcement Learning for Incremental DAG Discovery
+- [ ] Board 1279: DSAP: Enhancing Generalization in Goal-Conditioned Reinforcement Learning
+- [ ] Board 1289: LOG-Nav: Efficient Layout-Aware Object-Goal Navigation with Hierarchical Planning
+- [ ] Board 1290: Agent Journey Beyond RGB: Hierarchical SemanticSpatial Representation Enrichment for Vision-andLanguage Navigation
+- [ ] Board 1296: ME-SFDA: Marginal Exploration with Pyramidal Atkinson-Shiffrin Memory for Source-Free Domain Adaptation Learning Object-Centric Motion Priors from Human for Robotic Dexterous Manipulation
+- [ ] Board 1300: Coordinated Humanoid Robot Locomotion with Symmetry Equivariant Reinforcement Learning Policy
+- [ ] Board 1301: Autonomous Vehicle Path Planning by Searching with Differentiable Simulation
+- [ ] Board 1305: OmniDPO: A Preference Optimization Framework to Address Omni-Modal Hallucination
+- [ ] Board 1306: ChartEditor: A Reinforcement Learning Framework for Robust Chart Editing
+- [ ] Board 1311: Policy Search, Retrieval, and Composition via Task Similarity in Collaborative Agentic Systems
+- [ ] Board 1312: TMAE:Learning Targeted Multi-Agent Exploration via Causal Inference
+- [ ] Board 1315: Fair Algorithms with Probing for Multi-Agent MultiArmed Bandits
+- [ ] Board 1321: Conditional Diffusion Model for Multi-Agent Dynamic Task Decomposition
+- [ ] Board 1340: Communication-efficient Multi-Agent Reinforcement Learning with Spatiotemporal Information Hub
+- [ ] Board 1349: Many Minds, One Path: LLM-Augmented Consensus Decision for Distributed Control in Multi-Agent Collaborative Stable Scenarios
+- [ ] Board 1356: CR³: Boosting Compositional Reasoning in MLLMs Through Rule-Based Reinforcement Learning
+- [ ] Board 1363: LPPG-RL: Lexicographically Projected Policy Gradient Reinforcement Learning with Subproblem Exploration
+- [ ] Board 1374: Good-for-MDP State Reduction for Stochastic LTL Planning
+- [ ] Board 1376: First-Order Representation Languages for GoalConditioned RL
+- [ ] Board 1378: Learning Heuristic Functions for HTN Planning
+- [ ] Board 1379: Diverse Human Driving Vehicle Simulation in Background Traffic for Autonomous Driving Tests
+- [ ] Board 1380: Inapproximability of STRIPS Planning
+- [ ] Board 1383: Two Constraint Compilation Methods for Lifted Planning
+- [ ] Board 1384: Dominance Pruning and Heuristics in Optimal Adversarial Non-Deterministic Planning
+- [ ] Board 1387: ReflexDiffusion: Reflection-Enhanced Trajectory Planning for High-lateral-acceleration Scenarios in Autonomous Driving
+- [ ] Board 1388: D²PPO: Diffusion Policy Policy Optimization with Dispersive Loss
+- [ ] Board 1393: Towards Autonomous UAV Visual Object Search in City Space: Benchmark and Agentic Methodology
+- [ ] Board 1398: CorrectNav: Self-Correction Flywheel Empowers VisionLanguage-Action Navigation Model
+- [ ] Board 1401: Expand Your SCOPE: Semantic Cognition over PotentialBased Exploration for Embodied Visual Navigation
+- [ ] Board 1404: Real Garment Benchmark (RGBench): A Comprehensive Benchmark for Robotic Garment Manipulation Featuring a High-Fidelity Scalable Simulator
+- [ ] Board 1410: LiDARCrafter: Dynamic 4D World Modeling from LiDAR Sequences
+- [ ] Board 1412: STOLA: Self-Adaptive Touch-Language Framework for Tactile Commonsense Reasoning in Open-Ended Scenarios
+- [ ] Board 1420: Satisficing and Optimal Generalised Planning via Goal Regression
+- [ ] Board 1422: Automated Repair of Totally-Ordered Hierarchical Task Network Domains via Context-Free Grammars with Large Language Model Support
+- [ ] Board 1424: Hierarchical Reinforcement Learning with TopologyAware Exploration Framework for Multi-path Commodity Flow Problem
+- [ ] Board 1426: Planning with Uncertain Action Models
+- [ ] Board 1427: Probabilistic Hierarchical Goal Network Planning with UCT
+- [ ] Board 1433: Benchmarking Reinforcement Learning Algorithms for ICU Ventilator Settings: An Interpretable and Probabilistic Patient Environment for Doctor Agents
+- [ ] Board 1438: Vision-G1: Towards General Reasoning Vision-Language Models via Reinforcement Learning
+- [ ] Board 1445: Enhancing Spatial Reasoning Through Visual and Textual Thinking
+- [ ] Board 1452: Enhancing Exploration and Exploitation in Hierarchical Reinforcement Learning with Subgoal Graph Learning
+- [ ] Board 1475: Improving Stochastic Action-Constrained Reinforcement Learning via Truncated Distributions
+- [ ] Board 1489: Enhancing Diffusion Policies with Distribution-Matching Generator in Offline Reinforcement Learning
+

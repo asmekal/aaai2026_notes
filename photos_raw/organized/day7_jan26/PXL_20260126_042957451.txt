@@ -1,0 +1,8 @@
+SLIDE: Future Directions
+
+Key points:
+- Scale: Most ideas at the 1.5B / 124M scale probably won't scale. Ultimately we care about ideas that can scale.
+- Learning Algorithm: We should probably leverage more information than just a scalar reward (we spent $$$ to score each rollout, we should try to get more out of it).
+- Reward: Beyond just chasing for effectiveness, some of the most impactful research is about discovering interesting insights. We have no reward for that yet.
+
+Summary: This slide outlines future research directions including scaling challenges, improving learning algorithms to leverage more than scalar rewards, and developing rewards for discovering interesting insights beyond just effectiveness.

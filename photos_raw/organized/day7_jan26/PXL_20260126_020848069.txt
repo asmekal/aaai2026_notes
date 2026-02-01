@@ -1,0 +1,14 @@
+SLIDE: DeepScientist
+
+Charts shown:
+- (a) Research Idea Pipeline Statistics (bar chart showing Progress Ideas, Implemented Ideas, Total Ideas)
+- (b) Progress Success Rate (Progress/Implemented) - comparing with Selected vs w/o Selected
+- (c) Average Execution Time of Implemented Ideas (violin plots)
+
+Key message: "Producing genuinely impactful research is challenging"
+
+Website: http://ai-researcher.cn
+
+Affiliation: Westlake University
+
+Summary: This DeepScientist slide presents experimental results showing research idea pipeline statistics, progress success rates, and execution times, highlighting that producing genuinely impactful research remains challenging.

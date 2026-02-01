@@ -1,0 +1,17 @@
+SLIDE: Algorithm: Evolutionary Search
+
+Results table comparing models on Hyper-parameter and Algorithmic search:
+
+GRPO environment (accuracy):
+| Model           | Hyper-parameter |         |       | Algorithmic |         |       |
+|                 | Percentage | Average | Best  | Percentage | Average | Best  |
+| GPT-5           | 5.0%       | 45.0%   | 50.2% | 95.0%      | 44.5%   | 60.0% |
+| Claude-4.5-Sonnet| 41.1%     | 48.4%   | 69.4% | 58.9%      | 45.0%   | 67.4% |
+| Claude-4.5-Opus | 3.7%       | 44.4%   | 50.4% | 96.3%      | 46.5%   | 61.6% |
+
+nanoGPT environment (loss):
+| GPT-5           | 15.4%      | 3.254   | 3.195 | 84.6%      | 3.894   | 3.170 |
+| Claude-4.5-Sonnet| 31.3%     | 3.251   | 3.208 | 68.7%      | 3.679   | 3.208 |
+| Claude-4.5-Opus | 8.7%       | 3.329   | 3.147 | 91.3%      | 3.419   | 3.141 |
+
+Summary: This slide presents evolutionary search algorithm results comparing GPT-5, Claude-4.5-Sonnet, and Claude-4.5-Opus on hyper-parameter and algorithmic search tasks in GRPO and nanoGPT environments.

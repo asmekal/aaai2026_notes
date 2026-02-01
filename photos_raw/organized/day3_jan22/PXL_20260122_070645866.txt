@@ -1,0 +1,7 @@
+POSTER: Mind the Gap: The Divergence Between Human and LLM-Generated Tasks
+
+Authors: Yi-Long Lu, Jiajun Song, Chunhui Zhang, Wei Wang
+Affiliation: State Key Laboratory of General Artificial Intelligence, BIGAI, Beijing, China
+Contact: eyllong@gmail.com
+
+The poster investigates whether LLMs truly operate on human cognitive principles by comparing humans vs. GPT-4o in task generation experiments. Key findings include thematic gaps (LLMs biased toward "Mental & Artistic" tasks), social gaps (fewer multiplayer tasks), and embodiment gaps (LLMs overuse brain, neglect limb engagement). The conclusion recommends incorporating intrinsic motivation systems and embodied world models to build human-aligned AI.

@@ -1,0 +1,8 @@
+POSTER: CoMA: Compositional Human Motion Generation with Multi-modal Agents
+
+Authors: Shanlin Sun, Jiaqi Xu, Gabriel De Araujo, Shenghan Zhou, Hanwen Zhang, Ziheng Huang, Chenyu You, Xiaohui Xie
+Affiliations: University of California Irvine, State University of New York at Stony Brook, University of California San Diego, Chongqing University, Huazhong University of Science and Technology, Northeastern University
+
+Conference: AAAI
+
+The paper introduces CoMA, an agent-based solution for complex human motion generation, editing, and comprehension. It uses collaborative agents including a Task Planner, Motion Generator (SPAM), and Motion Reviewer (MVC) to handle compositional motion generation with spatial awareness and temporal understanding.

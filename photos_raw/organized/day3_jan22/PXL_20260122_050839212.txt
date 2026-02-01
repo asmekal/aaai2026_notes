@@ -1,0 +1,7 @@
+POSTER: Beyond ReAct: A Planner-Centric Framework for Complex Tool-Augmented LLM Reasoning
+
+Authors: Xiaolong Wei, Yuehu Dong, Xingliang Wang, Xingyu Zhang, Zhejun Zhao, Dongdong Shen, Long Xia, Dawei Yin
+Affiliations: Beihang University, Baidu Inc, Beijing University of Posts and Telecommunications, Beijing Jiaotong University
+Contact: xiaolongwei@buaa.edu.cn, zhaozhejun@baidu.com
+
+The poster proposes a planner-centric DAG framework that addresses limitations of reactive tool-augmented LLMs (local optimization, structural bottlenecks, high latency) by using Directed Acyclic Graphs for execution plans, achieving SOTA on StableToolBench with two-stage training (SFT+GRPO).

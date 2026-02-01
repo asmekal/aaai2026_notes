@@ -1,0 +1,34 @@
+POSTER: VIG-LLM: Enhancing Visual Grounding Capabilities in Closed-Box LLMs for Document Information Extraction without OCR Dependencies
+
+Authors: Sudhanshu Bhoi
+Affiliation: Amazon, India (sudhbee@amazon.com)
+Organization: Amazon Science
+Type: Workshop Paper, AAAI'26
+
+Motivation & Introduction:
+The Problem:
+- Large Language Models (LLMs) excel at document processing but lack visual grounding (the ability to locate where information comes from)
+- Business-critical tasks (finance, legal, medical) require verified data sources
+- Current solutions rely on external OCR (high cost/latency) or model fine-tuning (impossible for closed-box LLMs)
+
+The Solution:
+- VIG-LLM: A novel framework enabling closed-box LLMs (e.g., Claude, Nova) to generate bounding box coordinates without external OCR
+- Key Advantage: Achieves high reasoning capabilities with added explainability and reliability
+
+Methodology - Framework Architecture:
+- Visual Layout Deconstruction: Uses a U-Net model to segment document images into blocks
+- Multi-Agent System: Decomposes localization into sequential tasks
+- Human-In-The-Loop (HITL): Incorporates feedback for bounding box corrections and prompt alignment to handle ambiguities
+
+Experimental Results:
+- Datasets: Evaluated on FATURA (10,000 synthetic invoices) and CORD (11,000 receipts)
+- Accuracy: Achieved perfect accuracy over spatial-reasoning tuned MLLMs (like Amazon Nova Pro), matches performance of enterprise OCR solutions (e.g., AWS Textract)
+- Consistency: Demonstrated superior template-specific consistency compared to standalone LLMs
+- Operational Efficiency: Cost ~$4.16 per 1,000 pages (using Amazon Nova Pro), Latency: 3-5 seconds per document (comparable to cloud OCR)
+
+Conclusion & Future Work:
+- Summary: VIG-LLM successfully decomposes complex localization into manageable viewport tasks using multi-agent collaboration
+- Impact: Enables "closed-box" proprietary models to perform visual grounding without expensive OCR dependencies
+- Future Directions: Expanding to cross-lingual visual grounding and handling more complex document structures
+
+Summary: VIG-LLM is an Amazon framework that enables closed-box LLMs like Claude and Nova to perform visual grounding and document information extraction without external OCR, achieving comparable accuracy to enterprise OCR solutions at $4.16 per 1,000 pages.

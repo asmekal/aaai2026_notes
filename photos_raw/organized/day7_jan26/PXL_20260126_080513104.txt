@@ -1,0 +1,16 @@
+SLIDE: Kuhn - challenging accumulative growth
+
+Reference: Thomas Kuhn, "The Structure of Scientific Revolutions"
+
+Key concepts:
+- Paradigm Shift
+- Normal Science
+- Diagram showing: Pre-Science -> Paradigm Shift -> Normal Science (cycle)
+
+Questions posed:
+- To think about: What role does AI play?
+- What role do we play?
+
+Conference: AAAI AI4Research (Singapore Expo, Garnet 214)
+
+Summary: This slide discusses Thomas Kuhn's theory of scientific revolutions, presenting the concepts of paradigm shifts and normal science, and posing questions about the role of AI and humans in this framework.

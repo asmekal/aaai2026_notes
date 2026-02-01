@@ -1,0 +1,8 @@
+POSTER: MAPS: Multi-Agent Personality Shaping for Collaborative Reasoning
+
+Authors: Jian Zhang, Zhiyuan Wang, Zhangqi Wang, Fangzhi Xu, Qika Lin, Lingling Zhang, Rui Mao, Erik Cambria, Jun Liu
+Affiliations: Xi'an Jiaotong University, Nanyang Technological University, Chongqing University, Tsinghua University
+
+Poster number: 103
+
+The paper presents MAPS, a multi-agent system that shapes agent personalities based on the Big Five personality theory to improve collaborative reasoning. The approach assigns different personality traits to agents to enhance their problem-solving capabilities when working together.

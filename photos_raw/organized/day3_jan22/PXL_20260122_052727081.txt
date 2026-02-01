@@ -1,0 +1,6 @@
+POSTER: FilmSceneDesigner: Chaining Set Design for Procedural Film Scene Generation
+
+Authors: Zhifeng Xie, Keyi Zhang, Yue Wei, Jialing Cao, Fan Song, Jing Shao
+Affiliations: Shanghai University; Shanghai Engineering Research Center of Motion Picture Special Effects
+
+The poster presents FilmSceneDesigner, a method for procedural film scene generation through chained set design, with sections covering introduction, method, application, and experiments including a SetDesci Pro Dataset.

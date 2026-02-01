@@ -1,0 +1,9 @@
+SLIDE: AutoFigure
+
+Tagline: Automatically generate publication-quality scientific figures.
+
+Website: http://ai-researcher.cn
+
+Affiliation: Westlake University
+
+Summary: AutoFigure is a tool from Westlake University for automatically generating publication-quality scientific figures, with detailed pipeline diagrams showing offline data collection, model training, and online inference and generation phases.

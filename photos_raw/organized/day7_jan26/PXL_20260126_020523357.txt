@@ -1,0 +1,16 @@
+SLIDE: DeepScientist
+
+Workflow sections:
+- Human Findings (Paper, ICLR, Repositories)
+- DeepScientist Findings Memory
+- Strategize & Hypothesize
+- Implement & Verify (Code Repositories, Executable Code, Experiment Log)
+- Analyze & Report
+
+Key message: "Model scientific discovery as Bayesian Optimization, where only promising findings advance to higher-fidelity validation, balancing exploration and exploitation."
+
+Website: http://ai-researcher.cn
+
+Affiliation: Westlake University
+
+Summary: DeepScientist is a scientific discovery framework that models research as Bayesian Optimization, with components for strategizing, implementing, verifying, and analyzing research while balancing exploration and exploitation.

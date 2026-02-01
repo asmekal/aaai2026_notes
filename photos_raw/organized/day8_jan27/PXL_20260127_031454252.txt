@@ -1,0 +1,30 @@
+POSTER: LOOM: Personalized Learning Informed by Daily LLM Conversations Toward Long-Term Mastery via a Dynamic Learner Memory Graph
+
+Authors: Justin Cui, Kevin Pu, Tovi Grossman
+Affiliation: University of Toronto
+
+Motivation:
+- The Trade-off: Prior work privileges either continuity (maintaining a plan across sessions) or initiative (reacting to the moment), rarely both
+- The Gap: Learners are left to navigate the trade-off between recency (immediate relevance) and trajectory (cumulative, goal-aligned progress)
+- The Cognitive Burden: Learners must manually integrate isolated insights into a meaningful long-term trajectory
+
+LOOM Implementation:
+- Step 1: Conversation Observation & Summarization
+- Step 2: Topic Decision & Outlineformation
+- Step 3: Course Content Generation
+- Step 4: Update & Regroup Learner Graph
+
+Method: Agentic Pipeline:
+1. Observation & Summarization - Extracts concise learning intent, thematic tags, and difficulty estimates from spontaneous everyday chat logs
+2. Topic Decision - Proposes outlines to Strengthen existing goals or Explore adjacent "unknown unknowns" based on the graph
+3. Content Generation - Generates 3-4 module mini-courses with quizzes, tailored to the user's specific phrasing and demonstrated skill level
+4. Dynamic Graph Updates - Dynamically regroups completed modules into broader goal umbrellas to track cumulative mastery over time
+
+Evaluation: User Study (N=10)
+
+Next Steps:
+- Chat-Learn Integration
+- Editable Graphs
+- Longitudinal Validation
+
+Summary: LOOM is a system that uses daily LLM conversations to create personalized learning experiences through a dynamic learner memory graph, balancing immediate learning needs with long-term mastery goals through an agentic pipeline that observes conversations, makes topic decisions, generates content, and updates the learner graph.

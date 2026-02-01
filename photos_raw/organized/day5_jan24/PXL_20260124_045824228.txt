@@ -1,0 +1,6 @@
+POSTER: PerTouch: VLM-Driven Agent for Personalized and Semantic Image Retouching
+
+Authors: Zewei Chang, Zheng-Peng Duan, Jianxing Zhang, Chun-Le Guo, Siyu Liu, Hyungju Chun, Hyunhee Park, Zikun Liu, Chongyi Li
+Affiliations: VCIP, CS, Nankai University; Samsung R&D Institute China - Beijing; Samsung Electronics, NKIARI
+
+Summary: PerTouch is a unified diffusion-based framework for personalized image retouching that uses semantic parameter maps and a VLM-driven agent. The system handles both strong and weak user instructions through feedback-driven rethinking and scene-aware memory for long-term user preference modeling.

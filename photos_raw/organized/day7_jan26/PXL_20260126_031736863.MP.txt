@@ -1,0 +1,20 @@
+POSTER: Learning User Boredom Thresholds for a Conversational Robot
+
+Authors: Noam Zvi and Gal A. Kaminka
+Affiliation: Bar Ilan University
+Email: noamzvi22@gmail.com, galk@cs.biu.ac.il
+
+Poster number: WS 191
+
+Key sections:
+- Proactive Engagement without Repetition
+- Method: Two-Stage Learning of Constraints
+- Modeling Boredom as a Step Function
+- Experimental Setup (using EBBQ robot, approximately 150 activities)
+
+Results:
+- Respecting boredom constraints significantly extends interaction time
+- By accurately modeling the boredom mental state, the agent prevents premature session termination, keeping the user engaged for significantly longer periods
+- The average session length increased by 31.7% compared to the best baseline
+
+Summary: This poster presents a method for conversational robots to learn user boredom thresholds using a two-stage learning approach, resulting in 31.7% longer interaction sessions by respecting learned boredom constraints.

@@ -1,0 +1,13 @@
+POSTER: LongCat: From Mathematical Reasoning to Code: Generalization of Process Reward Models in Test-Time Scaling
+
+Authors: Zhengyu Chen, Yudong Wang, Teng Xiao, Ruochen Zhou, Xuesheng Yang, Wei Wang, Zhifang Sui, Jingang Wang
+Affiliations: Meituan LongCat Team, Peking University, Allen Institute for AI
+
+Key findings:
+- ASLAF Pipeline (Automatic Step-Level Annotation and Filtering) with 4 steps for data construction
+- Diminishing Returns of PRM Scaling: Larger models initially provide substantial accuracy improvements but show diminishing returns as model size increases
+- Diversity of Train Set Matters: Incorporating diverse data during reward model training maximizes accuracy and efficiency
+- MCTS consistently outperforms others as generation budget increases
+- PRMs trained on math corpora demonstrate comparable performance for code generation, identifying shared reasoning patterns
+
+The paper systematically analyzes Process Reward Model characteristics and presents key findings about scaling, diversity, search strategies, and cross-domain generalization.

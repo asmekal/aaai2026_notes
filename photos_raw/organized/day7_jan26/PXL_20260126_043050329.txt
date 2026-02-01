@@ -1,0 +1,24 @@
+SLIDE: Research Papers Overview
+
+Papers listed with arXiv links:
+
+1. "Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers"
+   - Chenglei Si, Diyi Yang, Tatsunori Hashimoto
+   - Stanford University
+   - https://arxiv.org/abs/2409.04109
+
+2. "The Ideation-Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas"
+   - Chenglei Si, Tatsunori Hashimoto, Diyi Yang
+   - Stanford University
+   - https://arxiv.org/abs/2506.20803
+
+3. "Predicting Empirical AI Research Outcomes with Language Models"
+   - Jiayin Wan, Chenglei Si, Chen Yun-Shin, Jie Du, Shi Feng
+   - UC Berkeley, Stanford, Penn State, Tongji (Northeastern University)
+   - https://arxiv.org/abs/2506.00794
+
+4. "Towards Execution-Grounded Automated AI Research"
+   - Chenglei Si, Zheng Yang, Tyler Clites, Emmanuel Candès, Diyi Yang, Tatsunori Hashimoto
+   - https://arxiv.org/abs/26011.4525
+
+Summary: This slide presents an overview of four related research papers on LLM-generated research ideas and automated AI research, with links to arXiv preprints.

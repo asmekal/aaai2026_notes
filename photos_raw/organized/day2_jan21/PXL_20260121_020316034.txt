@@ -1,0 +1,12 @@
+SLIDE: Bandit as a model selection (Xia et al 2024)
+
+Title: Bandit as a model selection
+Reference: Xia et al 2024
+
+Key points:
+- Presents the TI-UCB algorithm for model selection
+- Parameters include: n_i(t) (number of pulls on arm i), mu_i(t) (reward from arm i at time t)
+- Uses approximated slope (growth rate) and intercept of linear model for each arm
+- Model assumes reward from pulling arm i can be predicted based on number of times pulled and estimated parameters
+
+Summary: This slide presents the TI-UCB algorithm for bandit-based model selection, where reward prediction is modeled as a linear function of the number of arm pulls.

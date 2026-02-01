@@ -1,0 +1,6 @@
+POSTER: SlideTailor: Personalized Presentation Slide Generation for Scientific Papers
+
+Authors: Wencheng Zeng, Mingyu Ouyang, Langyue Cui, Hwee Tou Ng
+Affiliation: Department of Computer Science, National University of Singapore (NUS)
+
+The poster presents SlideTailor, a system for automatically generating personalized presentation slides from scientific papers, addressing challenges in content preferences, aesthetic preferences, and user customization through a human behavior-inspired agentic framework.

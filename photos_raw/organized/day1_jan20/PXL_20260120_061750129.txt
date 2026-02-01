@@ -1,0 +1,13 @@
+SLIDE: Algorithmic Design Modes for Human-AI Systems
+
+Four design modes presented:
+1. AI Supports Human Decisions - Decider: Human | Interaction Level: Low - Account for cognitive biases and human agency
+2. AI Decides Unless Uncertain - Decider: AI or Human | Interaction Level: Low - Account for AI uncertainty and frequency of requests
+3. AI Decides with Human Input - Decider: AI | Interaction Level: Med - Account for AI question and human-AI exchange quality
+4. AI and Humans Decide Jointly - Decider: AI and Human | Interaction Level: High - Account for mutual adaptation and co-learning
+
+Key message: "Create and test with humans ethically, consider decision responsibility"
+
+Source: A Framework for Human-Driven AI Development [AI Magazine-25]
+
+Summary: This slide presents a framework with four algorithmic design modes for human-AI collaboration systems, varying by decision authority (human vs AI) and interaction level (low to high), emphasizing ethical testing and decision responsibility.

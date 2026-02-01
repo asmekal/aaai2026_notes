@@ -1,0 +1,11 @@
+SLIDE: Open-Ended Search: The Main Points
+
+Key points:
+- Models are good at single, well-defined experiments
+  - BUT: can make occasional fatal design choices
+- Models are poor at proposing good follow-on experiments
+- The "professor-student" overnight-style is promising
+
+Affiliation: AI2
+
+Summary: This slide summarizes that AI models perform well on individual well-defined experiments but struggle with follow-on experiment proposals; a "professor-student" style interaction shows promise for overnight autonomous research.

@@ -1,0 +1,6 @@
+POSTER: MARS: Multi-Agent Adaptive Reasoning with Socratic Guidance for Automated Prompt Optimization
+
+Authors: Jian Zhang, Zhangqi Wang, Haiping Zhu, Kangda Cheng, Kai He, Bo Li, Qika Lin, Jun Liu, Erik Cambria
+Affiliations: Xi'an Jiaotong University, National University of Singapore, Nanyang Technological University
+
+Summary: This poster introduces MARS, a multi-agent system for automated prompt optimization using Socratic guidance. The framework employs adaptive reasoning strategies to iteratively improve prompts through multi-agent collaboration.

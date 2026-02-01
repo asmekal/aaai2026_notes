@@ -1,0 +1,8 @@
+SLIDE: DeepMind's AI Co-Scientist
+
+The slide shows an architecture diagram of DeepMind's AI Co-Scientist system, depicting a multi-agent workflow. The diagram includes:
+- Scientist Inputs section on the left
+- The AI co-scientist multi-agent system in the center containing multiple interconnected agents
+- AI for scientist outputs on the right
+
+Summary: This slide presents DeepMind's AI Co-Scientist, a multi-agent AI system designed to assist scientists, showing the flow from scientist inputs through the AI agent system to produce scientific outputs.

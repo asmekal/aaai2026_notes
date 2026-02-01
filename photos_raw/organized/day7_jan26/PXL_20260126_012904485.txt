@@ -1,0 +1,10 @@
+SLIDE: Open-Ended Search: The Overnight Agent
+
+Key points:
+- User gives agent a task
+- Agent works overnight
+- Discuss results in morning and give new task
+
+Affiliation: AI2
+
+Summary: This slide presents a concept for an "Overnight Agent" workflow where users assign tasks, the agent works autonomously overnight, and results are discussed the following morning before assigning new tasks.

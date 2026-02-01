@@ -1,0 +1,13 @@
+SLIDE: Prerequisite: Generate Good Ideas!
+
+Study design:
+- 7 NLP Topics (Bias, Coding, Safety, Multilingual, Factuality, Math, Uncertainty)
+- Human Ideas (N=19) -> Before Execution: Effectiveness: 4.83 -> After Execution by Experts -> Effectiveness: 4.78
+- AI Ideas (N=24) -> Before Execution: Effectiveness: 6.00 -> After Execution by Experts -> Effectiveness: 4.13
+
+Bar charts showing: Novelty Score, Excitement Score, Effectiveness Score, Overall Score
+- Shows comparison between Human and AI, with delta (Study2-Study1) indicated
+
+Reference: "The Ideation-Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas, Under Review"
+
+Summary: This slide shows the "ideation-execution gap" where AI-generated ideas scored higher before execution (6.00 effectiveness) but dropped significantly after expert execution (4.13), while human ideas remained more stable (4.83 to 4.78).

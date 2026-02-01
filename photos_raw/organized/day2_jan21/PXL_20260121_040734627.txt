@@ -1,0 +1,22 @@
+POSTER: SAMKE: An Open-Ended Autonomous Foundation-Model-Based Agent for Meta-Knowledge Discovery and Learning
+
+Title: SAMKE: An Open-Ended Autonomous Foundation-Model-Based Agent for Meta-Knowledge Discovery and Learning
+Authors: Nitin Vetchhi, Dianbo Liu
+Affiliations: National University of Singapore, Indian Institute of Science, Bangalore
+Venue: AAAI 2025 - Plan-FM Bridge, Singapore Expo
+Poster Number: WS 172
+
+Key sections visible:
+- Human-Inspired Weight-Space Planning
+- Technical Architecture
+- Motivation & Research Question
+- Methodology: Three-Level RL Training (Level I: Single Self-Edit, Level II: Chain-of-Self Edits, Level III: Open-Ended Exploration)
+- Adaptation Strategy Families
+- Plan-FM Bridge Alignment
+- Main Results: Outperforming State-of-the-Art (+23.6% vs LoRA FT, +10.4% vs DoD, +25.2% vs TTL)
+- Key Contributions
+- Future Directions
+
+Contact: ntnvetchhi@iisc.ac.in, github.com/Nitin2004, NUS & IISc
+
+Summary: This poster presents SAMKE, an autonomous foundation model agent that uses three-level reinforcement learning for meta-knowledge discovery, achieving significant improvements over baseline methods like LoRA fine-tuning.

@@ -1,0 +1,32 @@
+POSTER: Scalable Strategies for Agentic AI to Handle Long-Tail Enterprise Use Cases
+
+Author: Badri Narayanan Ravichandran
+Affiliation: Rutgers University
+Email: badri@cs.rutgers.edu
+
+Poster number: WS 141
+
+Core Idea: Adaptive Runtime for Agentic AI
+We introduce a dynamic runtime framework that adapts instructions, context, and models at inference time.
+
+Three Complementary Techniques:
+- Dynamic Prompting - adapts what the model is told
+- Dynamic Context Control (DCC) - adapts what the model sees
+- Dynamic Model Selection (DMS) - adapts which model is used
+
+Together, these enable cost-efficient, robust handling of long-tail tasks.
+
+Motivation: The Long-Tail Problem in Enterprise AI
+- Enterprise agentic workloads follow power-law (long-tail) distributions
+- Many routine (head) cases
+- Few but high-impact, high-complexity edge cases
+- Problem: Static prompting, static context, and single-model deployments are brittle to unseen edge cases
+- Key Insight: Progress will come from runtime adaptivity, not larger models
+
+Sections: Dynamic Prompting, Dynamic Context, Dynamic Routing
+
+Discussion & Implications:
+- Runtime adaptivity transforms LLM pipelines into self-regulating systems
+- Cost scales with task complexity, not raw input size
+
+Summary: This poster presents scalable strategies for handling long-tail enterprise use cases through dynamic prompting, context control, and model routing, enabling cost-efficient handling of edge cases through runtime adaptivity.

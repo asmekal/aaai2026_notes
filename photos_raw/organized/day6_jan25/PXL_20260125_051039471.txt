@@ -1,0 +1,12 @@
+POSTER: TARA: Token-Aware LoRA for Composable Personalization in Diffusion Models
+
+Authors: Yuqi Peng, Lingtao Zheng, Yufeng Yang, Yi Huang, Mingfu Yan, Jianzhang Liu, Shifeng Chen
+Affiliation: SIAT (Shenzhen Institute of Advanced Technology)
+
+Key insights:
+- Token-level interference: Different LoRA modules unintentionally focus on the same tokens rather than their own rare tokens
+- Spatial misalignment: Rare-token attention maps are not aligned with their corresponding concept regions
+
+Method: Token-Aware LoRA introduces token-aware constraints including Token Focus Masking (TFM) and Token Alignment Loss (TAL) to ensure each LoRA module affects only its intended concept, resolving interference and improving identity localization.
+
+The paper analyzes LoRA-based personalization and addresses identity mixing and feature leakage when composing multiple independently trained LoRA modules.

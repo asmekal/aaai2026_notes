@@ -1,0 +1,8 @@
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.MP.jpg
+.DS_Store
+.claude
+venv/

@@ -1,0 +1,27 @@
+POSTER: Auditing Generative AI Benchmarks with a Multi-Agent Compliance System
+
+Authors: Ananya Joshi, Michael Rudow
+Affiliations: Johns Hopkins University, Treseder.ai
+
+Institution: Johns Hopkins School of Medicine
+
+Key message: A multi-agent, SOP-aligned MDP framework with Monte Carlo uncertainty estimation cuts improved safety-labeling accuracy by up to 19% in compliance settings related to behavioral health.
+
+Sections:
+- Motivation
+- Approach and Methods
+- Experimental Setup and Results
+- Discussion & Next Steps
+
+Key features:
+- Parallel Monte-Carlo Simulations for Agents
+- >20% Outputs Non-Compliant
+- Rules-Based Graph Traversal Enabled
+- Majority Deterministic Policy
+
+Results Highlights:
+- Achieved an average of 16% (maximum 19%) relative to baseline
+- Required human review decreased
+- Unsafe responses labeled safe remained within the 95% confidence interval of the baseline
+
+Summary: This poster presents a multi-agent compliance system for auditing generative AI benchmarks, achieving up to 19% improvement in safety-labeling accuracy for behavioral health compliance settings using Monte Carlo uncertainty estimation.

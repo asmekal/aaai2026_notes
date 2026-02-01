@@ -1,0 +1,6 @@
+POSTER: StoryBox: Collaborative Multi-Agent Simulation for Hybrid Bottom-Up Long-Form Story Generation Using Large Language Models
+
+Authors: Zehao Chen, Rong Pan, Haoran Li
+Affiliations: School of Computer Science and Engineering, Sun Yat-sen University, Guangzhou, China; School of Arts, Sun Yat-sen University, Guangzhou, China
+
+The poster presents StoryBox, a framework where agents interact within a dynamic sandbox environment to generate emergent events, which form the foundations for complete long-form stories through a hybrid bottom-up approach combining environment modeling, a storyteller agent, and hierarchical story generation workflow.

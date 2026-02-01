@@ -1,0 +1,24 @@
+SLIDE: Wide Context: The Humboldtian Model
+
+Diagram showing layers (from outer to inner):
+- FASHION
+- COMMERCE
+- INFRASTRUCTURE
+- GOVERNANCE
+- CULTURE
+- NATURE
+
+Key principles:
+- Fast learns, slow remembers.
+- Fast proposes, slow disposes.
+- Fast is discontinuous, slow is continuous.
+- Fast and small instructs slow and big by accrued innovation and by occasional revolution.
+- Slow and big controls small and fast by constraint and constancy.
+
+Key quote: "Fast gets all our attention, slow has all the power."
+
+Reference: Stewart Brand (2018) "Pace Layering: How Complex Systems Learn and Keep Learning"
+
+Conference: AAAI AI4Research (Singapore Expo, Garnet 214)
+
+Summary: This slide presents the Humboldtian Model of pace layering, showing how different layers of civilization (from fashion to nature) operate at different speeds, with fast layers innovating and slow layers providing stability.

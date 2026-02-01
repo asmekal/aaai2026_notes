@@ -1,0 +1,34 @@
+POSTER: From Agentic AI to Autonomous Agents
+
+Author: Shiwali Mohan
+Title: Staff Applied AI Scientist, Toyota Research Institute
+Contact: @shiwalimohan (Twitter/X), shiwali.mohan@gmail.com, www.shiwali.me
+
+Key sections:
+
+Agentic AI - Agents + Reasoning:
+- Agentic AI systems rely upon the promise of foundation models 'reasoning' like humans do
+- What is reasoning? Humans reason in different ways depending our beliefs, information we have, and our prior experiences. And, it can be deductive, inductive, causal, etc.
+- Loosely defined terms like agents or reasoning are detrimental to a methodical approach for building and deploying autonomous agents that can reliably perform tasks autonomously or in collaboration with humans
+
+Defining an Intelligent Agent:
+- Agent: a computational entity with a perceive-decide-act decision cycle (Russell and Norvig 2022)
+- Sequential Decision Making: make a sequence of decisions to achieve a desirable outcome in the world (Sutton 1998)
+- Perceive the world and formulate a set of beliefs
+- Decide what to do next
+- Act in accordance with the decision
+
+Fill ML Methods for Decision Making in an Agent:
+- Rule-based agent that encodes which action to take in which state or knowledge; agent design solves SDM externally
+- Reinforcement learning (Kaelbling, Littman, and Moore 1996) learns from previous experience, requires an external world simulator
+- Automated planning (Ghallab, Nau, and Traverso 2004) uses explicit, internal causal models
+
+Foundation Models and Agents:
+- Incompleteness of the training paradigm
+- Inflexibility of the inference mechanism
+- Lack of a persistent decision space
+
+Towards Autonomous Agents:
+- World Models, Task Models, Human Models
+
+Summary: This poster examines the transition from agentic AI to truly autonomous agents, arguing that loosely defined terms like "agents" and "reasoning" hinder methodical development, and proposing a framework based on world models, task models, and human models for building reliable autonomous systems.

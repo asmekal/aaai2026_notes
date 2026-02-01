@@ -1,0 +1,23 @@
+POSTER: Evaluation of LLM Agents for Research Mentorship
+
+Authors: Abhinav Rajeev Kumar, Dhruv Toshyan, Paras Chopra
+Affiliation: Lossfunk, University of Illinois
+
+Poster numbers: WS 153, 154
+
+Research Question: Expert research mentorship is scarce. Can AI fill the gap?
+- Many students and early-career researchers lack access to expert guidance, hindering their progress from a rough idea to a publishable paper
+- While powerful, generalist Large Language Models can explain, suggest, and critique, true mentorship requires a deeper, more structured understanding of the research lifecycle
+- We ask the question: Can an AI mentor guide an undergraduate from ideation to a publishable conference paper?
+
+Introducing MENTOR: A stage-aware, tool-augmented assistant
+
+Key Findings:
+- Students find MENTOR's guidance more actionable, especially in later stages
+- The performance gap widens in document-grounded stages (D, E, F), demonstrating the value of specialized tools and stage-awareness when complexity increases
+
+Expert judges consistently prefer MENTOR:
+- 74.4% Win Rate vs. Claude Sonnet 4.5
+- 58.3% Win Rate vs. GPT-5
+
+Summary: This poster evaluates LLM agents for research mentorship, introducing MENTOR, a stage-aware assistant that outperforms Claude Sonnet 4.5 (74.4% win rate) and GPT-5 (58.3% win rate) in guiding students through the research process.

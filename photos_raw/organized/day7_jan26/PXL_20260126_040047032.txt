@@ -1,0 +1,17 @@
+SLIDE: Prerequisite: Generate Good Ideas!
+
+Study design:
+- 7 NLP Topics (Bias, Coding, Safety, Multilingual, Factuality, Math, Uncertainty)
+- Human Experts -> Condition 1: Human Ideas (N=49)
+- AI Agent -> Condition 2: AI Ideas (N=49) -> Condition 3: AI Ideas + Human Rerank (N=49)
+
+Blind Review by Experts (N=79):
+- Condition 1: Novelty Score: 4.84
+- Condition 2: Novelty Score: 5.64
+- Condition 3: Novelty Score: 5.81
+
+Bar charts showing comparison across: Novelty, Excitement, Feasibility, Effectiveness, Overall
+
+Reference: "Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers, ICLR 2025"
+
+Summary: This slide presents results from a large-scale study comparing AI-generated research ideas to human expert ideas across 7 NLP topics, showing AI ideas scored higher on novelty (5.64-5.81) compared to human ideas (4.84).

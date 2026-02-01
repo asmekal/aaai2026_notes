@@ -1,0 +1,26 @@
+POSTER: From Verification Burden to Trusted Collaboration: Design Goals for LLM-Assisted Literature Reviews
+
+Authors: Brenda Nogueira, Werner Geyer, Andrew Anderson, Toby Jia-Jun Li, Dongwhi Kim, Nuno Moniz, Nitesh V. Chawla
+
+Affiliations:
+- Lucy Family Institute for Data and Society, University of Notre Dame
+- IBM Research
+
+Poster number: WS 158
+
+Key Insights:
+- Researchers rely on diverse ecosystem of LLMs
+- Authors highlight the lack of traceable verification
+- Challenge: Find contextually relevant papers
+- Bottleneck: semantic and citation integrity across interactive revisions
+
+Design Goals:
+- Domain-Based Knowledge Organization: tools should build conceptual map
+- Structured Comparison and Relevance Filtering: concise comparative outputs rather than long summaries
+- Author-Aware Summaries and In-Situ Verification: link each statement to its originating passage
+- Style and Consistency and Domain Adaptation: distinguish between author-level adaptation and domain-level adaptation
+- Validation and Transparency: interactive guidance to help users formulate clearer queries and explain why outputs were generated
+
+Proposed Framework for LLM-Assisted Literature Review (end-to-end)
+
+Summary: This poster proposes design goals for LLM-assisted literature reviews, addressing challenges like verification burden, citation integrity, and the need for structured, comparative, and interpretable information in research workflows.

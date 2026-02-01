@@ -1,0 +1,16 @@
+SLIDE: Summary
+
+Takeaways:
+1. LLMs can now do large chunks of research...
+2. can do systematic, long-horizon research...
+3. but not fully autonomous, open-ended research (yet)
+4. Discovery machines = tools +
+   - control: plan + act + reflect
+   - memory: knowledge state + research state
+   - interface: cognitively accessible dashboard
+
+Sections mentioned: Interactive Data, Autonomous (Single Run), Long (The Outer Loop) -> Open Loop
+
+Affiliation: AI2
+
+Summary: This summary slide concludes that LLMs can handle significant research tasks and systematic long-horizon work, but fully autonomous open-ended research remains elusive; discovery machines require tools plus control, memory, and good interfaces.

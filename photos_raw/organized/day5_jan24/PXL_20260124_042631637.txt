@@ -1,0 +1,6 @@
+POSTER: T-LoRA: Single Image Diffusion Model Customization Without Overfitting
+
+Authors: Vera Soboleva, Aibek Alanov, Andrey Kuznetsov, Konstantin Sobolev
+Affiliations: FusionBrain Laboratory, HSE University
+
+Summary: T-LoRA tackles the overfitting problem in few-shot diffusion model personalization by using timestep-dependent LoRA rank masking. The method is based on the observation that higher (noisier) diffusion timesteps are more vulnerable to overfitting, enabling diverse and flexible image generation while maintaining concept fidelity.

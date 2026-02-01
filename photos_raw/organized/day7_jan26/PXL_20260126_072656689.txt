@@ -1,0 +1,29 @@
+POSTER: Xtra-GPT: LLMs for Context-Aware and Controllable Academic Paper Revision via Human-AI Collaboration
+
+Authors: Nuo Chen, Andre Huikai Lin, Jiaying Wu, Junyi Hou, Zining Zhang, Qian Wang, Xidong Wang, Bingsheng He
+Affiliation: National University of Singapore (NUS)
+
+Poster number: WS 160
+
+Resources: GitHub, HuggingFace
+
+Motivation:
+- Origin: LLMs have recently achieved state-of-the-art performance on mathematical reasoning benchmarks
+- (a) Direct & One-Pass Revision w/ Proprietary LLMs
+- (b) Context-Aware Iterative Revision w/ ICL & HAC
+- Proprietary LLMs focus only on surface-level language refinement and fail to resolve the central, deeper problem
+
+ReviseQA Dataset:
+- 7,000 research papers from top-tier venues
+- 140,000 instruction-response pairs
+
+Controllable Post-Training:
+- Target revision p*, original paragraph p
+- Instruction q, full paper context T
+
+Framework:
+- Retrieval -> Input Prompt -> Xtra-GPT -> Post Training/Inference -> Revision
+- Score Prediction (Soundness, Novelty, Editing, Coherence, Overall)
+- Controllable Evaluation with Strong LLM as Judge
+
+Summary: Xtra-GPT is a framework for context-aware and controllable academic paper revision, trained on 140,000 instruction-response pairs from 7,000 research papers, enabling deeper revision beyond surface-level language refinement.

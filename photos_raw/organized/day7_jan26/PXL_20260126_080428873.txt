@@ -1,0 +1,16 @@
+SLIDE: Where Good Ideas Come From
+
+Reference: Steven Johnson
+
+Key concepts listed:
+- The Adjacent Possible
+- Liquid Networks
+- The Slow Hunch
+- Serendipity
+- Error
+- Exaptation
+- Platforms
+
+Conference: AAAI AI4Research (Singapore Expo, Garnet 214)
+
+Summary: This slide references Steven Johnson's framework for understanding innovation, listing key concepts like the adjacent possible, liquid networks, slow hunches, serendipity, error, exaptation, and platforms as sources of good ideas.

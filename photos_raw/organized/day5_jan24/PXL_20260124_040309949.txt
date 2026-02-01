@@ -1,0 +1,6 @@
+POSTER: LLM Collaboration with Multi-Agent Reinforcement Learning
+
+Authors: Shuo Liu, Zeyu Liang, Xueguang Lyu, Christopher Amato
+Affiliation: Khoury College of Computer Science, Northeastern University
+
+Summary: This poster presents a framework for LLM collaboration using multi-agent reinforcement learning, formulating the problem as a Dec-POMDP. The method called MAGRPO enables multiple decentralized LLM agents to cooperatively solve tasks through language-based observations and actions, with experiments on writing and coding collaboration benchmarks (TLDR, arXiv, HumanEval, CoopHumanEval).

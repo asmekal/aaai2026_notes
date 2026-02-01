@@ -1,0 +1,6 @@
+POSTER: Generating Sketches in a Hierarchical Auto-Regressive Process for Flexible Sketch Drawing Manipulation at Stroke-Level
+
+Authors: Sicong Zang, Shuhui Gao, Zhijun Fang
+Affiliation: School of Information and Intelligence Science, Donghua University, Shanghai 201620, China
+
+Summary: This poster proposes Sketch-HARP for flexible sketch drawing manipulation at stroke-level. Instead of producing an entire sketch at once, each stroke is generated through a hierarchy including stroke embedding representation and position prediction, enabling flexible manipulation like adding, removing, or modifying individual strokes.

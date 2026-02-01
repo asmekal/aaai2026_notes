@@ -1,0 +1,8 @@
+POSTER: Assemble Your Crew: Automatic Multi-agent Communication Topology Design via Autoregressive Graph Generation
+
+Authors: Shiyuan Li, Yixin Liu, Qingsong Wen, Chengqi Zhang, Shirui Pan
+Affiliations: Griffith University, Squirrel AI Learning, Hong Kong Polytechnic University
+
+Summary: This poster introduces ARG-Designer, which reformulates multi-agent system topology design as conditional autoregressive graph generation. The method constructs collaboration graphs from scratch, jointly modeling topology and composition, achieving consistent SOTA results on 6/6 datasets while being token-efficient and showing improved robustness to prompt injection.
+
+Contact: il.shiy118@gmail.com

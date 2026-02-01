@@ -1,0 +1,6 @@
+POSTER: Efficient Diffusion Planning with Temporal Diffusion
+
+Authors: Jiaming Guo, Rui Zhang, Zerun Li, Yunkai Gao, Shaohui Peng, Siming Lan, Xing Hu, Zidong Du, Xishan Zhang, Ling Li
+Affiliation: SKL of Processors, Institute of Computing Technology, CAS
+
+Summary: This poster proposes the Temporal Diffusion Planner (TDP), which improves decision efficiency by distributing denoising steps across the time dimension. TDP generates an initial plan that becomes progressively more vague over time, and updates the plan with a small number of denoising steps at each subsequent time step, reducing computational overhead while maintaining performance.

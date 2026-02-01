@@ -1,0 +1,6 @@
+POSTER: Multimodal DeepResearcher: Generating Text-Chart Interleaved Reports From Scratch with Agentic Framework
+
+Authors: Zhourui Yang, Bo Pan, Han Wang, Yiyao Wang, Xingyu Liu, Luoman Wang, Yingchaoie Feng, Haozhe Feng, Minfeng Zhu, Bo Zhang, Wei Chen
+Affiliations: Zhejiang University, Tencent
+
+Summary: This poster presents a multimodal framework for generating research reports that integrate text and charts/visualizations. The system addresses the challenge of creating coherent reports with interleaved text and visual content, using an agentic framework approach.

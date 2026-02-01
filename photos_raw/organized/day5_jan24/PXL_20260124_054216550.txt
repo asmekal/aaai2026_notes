@@ -1,0 +1,7 @@
+POSTER: SAPO: Self-Adaptive Process Optimization Makes Small Reasoners Stronger
+
+Authors: Kaiyuan Chen, Guangmin Zheng, Jin Wang, Xiaobing Zhou, Xuejie Zhang
+Affiliation: School of Information Science and Engineering, Yunnan University, Yunnan, P.R. China
+Contact: chenkaiyuan@stu.ynu.edu.cn, wangjin@ynu.edu.cn
+
+Summary: SAPO proposes a Self-Adaptive Process Optimization method to improve multi-step reasoning performance in SLMs. The approach uses online process-level supervision to effectively reduce the gap between the reasoner and verifier, with Error-Related Negativity (ERN) for spontaneous detection and localization of errors shortly after making incorrect decisions.

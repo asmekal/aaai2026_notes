@@ -1,0 +1,6 @@
+POSTER: MemGuide: Intent-Driven Memory Selection for Goal-Oriented Multi-Session LLM Agents
+
+Authors: Yiming Du, Bingbing Wang, Yang He, Bin Liang, Baojun Wang, Zhongyang Li, Lin Gui, Jeff Z. Pan, Ruifeng Xu, Kam-Fai Wong
+Affiliations: The Chinese University of Hong Kong; Harbin Institute of Technology, Shenzhen, China
+
+Summary: This poster presents MemGuide, a method for intent-driven memory selection in goal-oriented multi-session LLM agents. The approach addresses semantic similarity limitations in retrieval-augmented generation for long-term memory utilization in task-oriented dialogue systems.

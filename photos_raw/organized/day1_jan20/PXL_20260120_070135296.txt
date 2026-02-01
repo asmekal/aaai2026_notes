@@ -1,0 +1,22 @@
+SLIDE: Multi-Agent Reinforcement Learning: Foundations and Modern Approaches
+
+Book: "Multi-Agent Reinforcement Learning: Foundations and Modern Approaches"
+Authors: Stefano V. Albrecht, Filippos Christianos, Lukas Schafer
+Publisher: The MIT Press
+
+Chapters on:
+- Reinforcement learning
+- Game theory
+- Deep learning
+- Multi-agent (deep) RL
+- Practical aspects
+
+Extra material:
+- Python codebase
+- Lecture slides
+
+Website: www.marl-book.com
+
+Quote: "The authors meticulously bring reinforcement learning together with game theory to provide a foundation for research and application of multi-agent reinforcement learning. This book is the perfect starting point for a grounding in the field." - Andrew Barto, University of Massachusetts Amherst
+
+Summary: This slide promotes a textbook on multi-agent reinforcement learning covering RL, game theory, deep learning, and practical aspects, with supplementary Python code and lecture materials available at marl-book.com.

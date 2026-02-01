@@ -1,0 +1,13 @@
+POSTER: Scalable and Accurate Graph Reasoning with LLM-Based Multi-Agents
+
+Authors: Yuwei Hu, Runlin Lei, Xinyi Huang, Zhewei Wei, Yongchao Liu
+Affiliations: Renmin University of China, Beijing, China; Ant Group, Beijing, China
+
+Sections:
+- Introduction
+- Contributions (proposing GraphAgent-Reasoner, a LLM-based multi-agent framework for graph reasoning)
+- Method (Algorithm Initializing, Distributed Execution, Master Generalization)
+- Experimental Results (performance on classic graph reasoning tasks and larger scale graphs)
+- Case Study
+
+Summary: This poster presents GraphAgent-Reasoner, a multi-agent framework using LLMs for graph reasoning tasks. The method demonstrates scalability to graphs with 1,000+ nodes and shows experimental results on both classic graph reasoning benchmarks and larger scale graphs.

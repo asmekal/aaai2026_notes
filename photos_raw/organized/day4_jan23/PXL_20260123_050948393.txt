@@ -1,0 +1,6 @@
+POSTER: RetouchAgent: Towards Interactive and Explainable Image Retouching with MLLM Agents
+
+Authors: Shuo Zhang, Xinyu Yang
+Affiliation: Xi'an Jiaotong University, Xi'an, China
+
+Summary: This poster proposes RetouchAgent, a multi-agent MLLM framework for interactive and interpretable image retouching. The system integrates an intent-aware retrieval module, a lightweight operation library for tonal adjustments, and a reflection mechanism. Experiments were conducted on MIT-Adobe FiveK and PPR10K datasets.

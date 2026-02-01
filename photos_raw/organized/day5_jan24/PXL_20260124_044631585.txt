@@ -1,0 +1,6 @@
+POSTER: VisionReward: Fine-Grained Multi-Dimensional Human Preference Learning for Image and Video Generation
+
+Authors: Jiazheng Xu, Yu Huang, Jiale Cheng, Yuanming Yang, Jiajun Xu, Yuan Wang, Wenbo Duan, Shen Yang, Qunlin Jin, Shurun Li, Jiayan Teng, Zhuoyi Yang, Wendi Zheng, Xiao Liu, Dan Zhang, Ming Ding, Xiaohan Zhang, Xiaotao Gu, Shiyu Huang, Minlie Huang, Jie Tang, Yuxiao Dong
+Affiliation: Z.AI
+
+Summary: VisionReward presents a fine-grained, multi-dimensional approach to human preference learning for image and video generation. The method addresses reward hacking in RLHF by using hierarchical diagnostic dimensions covering stability, composition, fidelity, and other visual quality aspects, achieving state-of-the-art performance on image and video benchmarks.

@@ -1,0 +1,45 @@
+ID,Full Name,Date,Time,Duration
+TH01,"A Decade of Sparse Training: Why Do We Still Stick to Dense Training?",Tuesday January 20,8:30am-12:30pm,Half-day
+TH02,"Brain-Inspired AI 2.0: Aligning Language Models Across Languages and Modalities",Tuesday January 20,8:30am-12:30pm,Half-day
+TH03,"Handling Out-of-Distribution Data in the Open World: Principles and Practice for Reliable AI",Tuesday January 20,8:30am-12:30pm,Half-day
+TH04,"LLMs for Optimization: Modeling, Solving, and Validating with Generative AI",Tuesday January 20,8:30am-12:30pm,Half-day
+TH05,"Plan, Activity, and Intent Recognition (PAIR)",Tuesday January 20,8:30am-12:30pm,Half-day
+TH06,Hyperbolic Geometry for Foundation Models: A Tutorial,Tuesday January 20,8:30am-12:30pm,Half-day
+TH07,Uncertainty Quantification for Large Language Models,Tuesday January 20,8:30am-12:30pm,Half-day
+TH08,Algorithms and Systems for Efficient Inference in Generative AI,Tuesday January 20,2:00pm-6:00pm,Half-day
+TH09,"Multimodal Foundation Models in Modern Healthcare: Principles, Practices, and Beyond",Tuesday January 20,2:00pm-6:00pm,Half-day
+TH10,Trustworthy Machine Reasoning with Foundation Models,Tuesday January 20,2:00pm-6:00pm,Half-day
+TH11,"Multi-modal Time Series Analysis: Methods, Datasets, and Applications",Tuesday January 20,2:00pm-6:00pm,Half-day
+TH12,Large Language Models meet Logical Reasoning,Tuesday January 20,2:00pm-6:00pm,Half-day
+TH13,Towards Trustworthy and Socially Responsible Generative Foundation Models,Tuesday January 20,2:00pm-6:00pm,Half-day
+TH14,"Structured Representation Learning: Interpretability, Robustness and Transferability for Large Language Models",Tuesday January 20,2:00pm-6:00pm,Half-day
+TH15,"Tutorial on LLM-based Multi-Agent Systems: From Foundations to Frontiers",Tuesday January 20,2:00pm-6:00pm,Half-day
+TH16,"Bandits, LLMs, and Agentic AI",Wednesday January 21,8:30am-12:30pm,Half-day
+TH17,Domain Model Learning for Automated Planning,Wednesday January 21,8:30am-12:30pm,Half-day
+TH18,Foundations of Interpretable Deep Learning,Wednesday January 21,8:30am-12:30pm,Half-day
+TH19,"When AI Forgets for Good: The Science and Practice of Machine Unlearning for AI Safety - Progress, Pitfalls, and Prospects",Wednesday January 21,8:30am-12:30pm,Half-day
+TH20,"Model Reuse in the LLM Era: Leveraging Pre-Trained Resources with Classical and Modern Approaches",Wednesday January 21,8:30am-12:30pm,Half-day
+TH21,Modern Methods in Associative Memory,Wednesday January 21,8:30am-12:30pm,Half-day
+TH22,"Optimal Transport-Driven Machine Learning: Techniques and Applications",Wednesday January 21,8:30am-12:30pm,Half-day
+TH23,"Human centered AI: challenges and opportunities",Wednesday January 21,2:00pm-6:00pm,Half-day
+TH24,"Foundation Models for Time Series Analysis: A Tutorial",Wednesday January 21,2:00pm-6:00pm,Half-day
+TH25,"Agentic AI for Scientific Discovery: Benchmarks, Frameworks, and Applications",Wednesday January 21,2:00pm-6:00pm,Half-day
+TH26,"Generative AI in Healthcare: Causality, Decision, and Real-world Case Study",Wednesday January 21,2:00pm-6:00pm,Half-day
+TH27,Discrete Choice and Applications,Wednesday January 21,2:00pm-6:00pm,Half-day
+TH28,"Neural Network Reprogrammability: A Unified Framework for Parameter-Efficient Foundation Model Adaptation",Wednesday January 21,2:00pm-6:00pm,Half-day
+TH29,Toward Foundation Models for Detecting Abnormal Activities on Graphs,Wednesday January 21,2:00pm-6:00pm,Half-day
+TQ01,Deep Representation Learning for Tabular Data,Tuesday January 20,8:30am-10:15am,Quarter-day
+TQ02,"From Underspecification to Alignment: Breaking the One-Model Mindset for Reliable AI",Tuesday January 20,8:30am-10:15am,Quarter-day
+TQ03,"Bridging Healthcare and AI: EHR-Enhanced Clinical Conversational Systems with LLMs: A Comprehensive Tutorial",Tuesday January 20,10:45am-12:30pm,Quarter-day
+TQ04,Evolution of Neural Networks,Tuesday January 20,2:00pm-3:45pm,Quarter-day
+TQ05,The Many Faces of Multiplicity in Machine Learning,Tuesday January 20,2:00pm-3:45pm,Quarter-day
+TQ06,"Auto-Formalization in Large Language Models era: From Mathematical Proofs to Verifying LLM Reasoning",Tuesday January 20,2:00pm-3:45pm,Quarter-day
+TQ07,"Beyond Graph Distribution Shifts: LLMs, Adaptation, and Generalization",Tuesday January 20,4:15pm-6:00pm,Quarter-day
+TQ08,"Rule Learning in the LLM Era: Foundations, Techniques, and Applications",Tuesday January 20,4:15pm-6:00pm,Quarter-day
+TQ09,The Application of Generative AI and Intelligent Agents in Low-level Vision,Wednesday January 21,8:30am-10:15am,Quarter-day
+TQ10,Black-box Optimization from Offline Datasets,Wednesday January 21,8:30am-10:15am,Quarter-day
+TQ11,"Knowledge Distillation for Language Models: Challenges and Opportunities with Sequential Data",Wednesday January 21,10:45am-12:30pm,Quarter-day
+TQ12,"Clustering High-dimensional Data: Balancing Abstraction and Representation",Wednesday January 21,10:45am-12:30pm,Quarter-day
+TQ13,Recent Advances in Multi-Objective Search,Wednesday January 21,2:00pm-3:45pm,Quarter-day
+TQ14,"Computational Optimization in LLM Inference: Reuse and Delegation",Wednesday January 21,2:00pm-3:45pm,Quarter-day
+TQ15,"Computational Pathology Foundation Models: Datasets, Adaptation Strategies, and Evaluations",Wednesday January 21,4:15pm-6:00pm,Quarter-day

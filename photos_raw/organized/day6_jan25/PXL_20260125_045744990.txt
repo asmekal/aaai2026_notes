@@ -1,0 +1,10 @@
+POSTER: MM-R1: Unleashing the Power of Unified Multimodal Large Models for Personalized Image Generation
+
+Authors: Qian Liang, Yujia Wu, Kuncheng Li, Jiwei Wei, Shiyuan He, Jinyu Guo
+
+Key contributions:
+- MM-R1 framework that equips unified MLLMs with personalized image synthesis capabilities through cross-modal reasoning strategy (X-CoT) combining subject grounding and conditioned generation
+- X-CoT Data Engine for automated pipeline generating structured cross-modal reasoning annotations
+- Extended GRPO to personalized image synthesis with multi-aspect rewards
+
+The paper presents a unified framework achieving personalization by deeply integrating reasoning, using a two-stage approach (X-CoT Stage1 Understanding and Stage2 Generation) to improve subject fidelity and controllability in image generation.

@@ -1,0 +1,23 @@
+POSTER: A Unified Theoretical Framework for AI-Empowered Research: Unifying Processes, Collaborations, and Thinking Paradigms
+
+Authors: Feng Xiong, Xinguo Yu, Hon Wai Leung, Aoren Mo
+Affiliations:
+- mountain@mail.ccnu.edu.cn, xgyu@ccnu.edu.cn, hwleong@comp.nus.edu.sg
+- Faculty of Artificial Intelligence in Education, Central China Normal University
+- Department of Computer Science, National University of Singapore (NUS)
+
+Conference: AAAI-2026, Workshop on AI4Research
+
+Sections visible:
+- Unified Theoretical Framework for AI-Empowered Research
+- Research Actors (AI Researchers, Human Researchers)
+- AI-Empowered Research Process
+- Three-Stage Process of AI4Research
+- Human-AI Collaboration Models
+- AI-Empowered Research Thinking
+- Theoretical Validation: AlphaFold Lifecycle
+- Empirical Verification: Paper2Presentation
+- Theory Implementation Protocols
+- Call for Collaboration
+
+Summary: This poster presents a unified theoretical framework for AI-empowered research, outlining how AI and human researchers collaborate through different stages and thinking paradigms, with validation examples including AlphaFold lifecycle analysis.

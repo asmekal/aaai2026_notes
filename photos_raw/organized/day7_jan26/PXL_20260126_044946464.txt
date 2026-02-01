@@ -1,0 +1,18 @@
+POSTER: Polaris: Multi Agentic System for Conversational Enterprise Analytics
+
+Authors: Varuni H K, Soham Sarkar, Santosh Hegde
+Affiliation: Couchbase, Bangalore, India
+
+Poster number: WS 144
+
+Abstract: Enterprise systems are often data-rich yet insight-poor due to the complexity of querying, visualizing, and interpreting heterogeneous datasets. While large language models enable natural language access to data, single-agent approaches struggle with multi-step reasoning and error recovery. We present Polaris, a multi-agent framework for conversational enterprise analytics that formulates orchestration as a decision-theoretic assignment problem. Polaris dynamically matches specialized ReAct agents to tasks using capability and cost, enabling risk-aware coordination under uncertainty.
+
+Approach: Dynamic Task Coordination (DTC) - Polaris uses DTC to orchestrate agents. For each task, the supervisor assigns an agent by maximizing the utility function.
+
+Architecture includes: Tools, Sub Agents, Manager Agent, SUPERVISOR, Query Expert, Charting Expert, Report Expert, Reasoning Expert
+
+Result and Evaluation:
+- Evaluated on structured enterprise Airbnb dataset with 70,000 data points across 16 fields
+- Metrics: Semantic Similarity (0.85), Context Precision (0.99), Answer Relevancy (0.90)
+
+Summary: Polaris is a multi-agent system for enterprise analytics that uses dynamic task coordination to assign specialized agents to tasks, achieving high semantic similarity and precision on enterprise data queries.

@@ -1,0 +1,6 @@
+POSTER: Beyond Simple Edits: X-Planner for Complex Instruction-Based Image Editing
+
+Authors: Chun-Hsiao Yeh, Yilin Wang, Nanxuan Zhao, Richard Zhang, Yuheng Li, Yi Ma, Krishna Kuma Singh
+Affiliations: UC Berkeley, HKU, Adobe Research
+
+The poster presents X-Planner, a method for complex instruction-based image editing that handles challenges like multi-object reasoning, multi-task planning, and indirect/implicit cues. The methodology involves decomposing complex user intent, generating masks and boxes as spatial controls, and selecting editing models suitable for each edit type.

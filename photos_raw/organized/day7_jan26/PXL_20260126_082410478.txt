@@ -1,0 +1,12 @@
+SLIDE: Vibe Coding as Technical Debt
+
+Definition: Technical debt (or "tech debt") is a software development concept representing the implied future cost of reworking a solution caused by choosing an easy, fast, or subpar, solution now instead of a better, more robust approach.
+
+Quote - Laurence Moroney: Good debt exists. Where clear objectives are met, business value is delivered and there is human understanding.
+
+Source: Stanford CS230 | Autumn 2025 | Lecture 9 Career Advice in AI
+Screen capture modified by Nana Banana
+
+Conference: AAAI AI4Research (Singapore Expo, Garnet 214)
+
+Summary: This slide discusses "vibe coding" in the context of technical debt, noting that while quick solutions create debt, good debt can exist when objectives are met and human understanding is maintained.

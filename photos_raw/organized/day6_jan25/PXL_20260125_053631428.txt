@@ -1,0 +1,13 @@
+POSTER: SheetBrain: A Neuro-Symbolic Agent for Accurate Reasoning over Complex and Large Spreadsheets
+
+Authors: Ziwei Wang, Jiayuan Su, Mengyu Zhou, Huaxing Zhao, Mingjie Jia, Xiao Lu, Haoyu Dong, Xiaojun Ma, Shi Han, Dongmei Zhang
+Affiliations: Peking University, Zhejiang University, Microsoft Research
+
+Conference: AAAI-26
+
+Main contributions:
+- Neuro-Symbolic Dual-Workflow Spreadsheet Agent combining LLM-based reasoning with symbolic execution
+- Understand-Execute-Validate Pipeline for Reliable Reasoning
+- SheetBench: Agile Benchmark for Large & Complex Spreadsheets
+
+The paper presents SheetBrain, a neuro-symbolic agent that combines LLM reasoning with symbolic execution for accurate reasoning over complex spreadsheet data through a three-stage pipeline of understanding, execution, and validation.

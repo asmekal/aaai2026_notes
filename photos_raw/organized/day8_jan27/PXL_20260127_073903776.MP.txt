@@ -1,0 +1,31 @@
+POSTER: CoSMAC: A Benchmark for Evaluating Communication and Coordination in LLM-Based Agents
+
+Authors: Anatolii Borzilov, Alexey Skrynnik, Aleksandr Panov
+Affiliation: CogAI, MIRAI
+
+Key sections:
+
+Problem:
+- Current LLM-based multi-agent environments have clear objectives, structured interactions, and quantitative evaluation
+- CoSMAC addresses this problem by combining text-based setting and evaluation of the classic MARL environment SMAC with explicit natural language communication between agents
+
+Environment:
+- CoSMAC extends SMAC and SMACv2 with LLM-controlled agents in StarCraft II battle scenarios
+- Agents receive text observations, act in micromanagement, and communicate via natural language messages
+
+Scenarios Overview:
+- Micromanagement (M)
+- Micromanagement-Communication (MC)
+
+Experiments:
+- Eight different LLMs were evaluated using dataset collection
+- The resulting dataset was used for supervised fine-tuning of Qwen2.5 7B
+- LLM agents were compared with the MARL method QMIX (without communication)
+
+Sycophancy:
+- LLM agents exhibit a tendency toward sycophancy: they follow orders from allies even when these orders lead to defeat
+- This behavior is especially evident in C Scenarios, where the micromanagement aspect of the environment has little effect on the battle outcome
+
+Results table shows various models including Gemini 2.5 Flash, DeepSeek R1, GLM-4.1, Llama 4, Claude 3.7, Qwen 2.5B, and others with their performance metrics.
+
+Summary: CoSMAC is a benchmark for evaluating LLM-based agents' communication and coordination capabilities in StarCraft II scenarios, revealing that LLM agents exhibit sycophancy behavior where they follow ally orders even when detrimental to outcomes.

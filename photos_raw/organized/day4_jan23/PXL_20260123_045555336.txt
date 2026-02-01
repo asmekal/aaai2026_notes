@@ -1,0 +1,10 @@
+POSTER: InterCoser: Interactive 3D Character Creation with Disentangled Fine-Grained Features
+
+Authors: Yi Wang, Jian Ma, Zhuo Su, Guidong Wang, Jingyu Yang, Yu-Kun Lai, Kun Li
+Affiliations:
+- Tianjin University, China
+- Changzhou Institute of Technology, China
+- ByteDance, China
+- Cardiff University, British
+
+Summary: This poster presents InterCoser, an interactive framework for generating and editing 3D characters with disentangled representations. The system uses a Sketch-to-3D Decoupled Matching (SDM) Network and geometry-prior-guided 3D Gaussian reconstruction for fine-grained part-level manipulation and clothing transfer.

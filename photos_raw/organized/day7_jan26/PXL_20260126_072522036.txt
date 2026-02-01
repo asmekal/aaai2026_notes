@@ -1,0 +1,33 @@
+POSTER: Beyond Brainstorming: What Drives High-Quality Scientific Ideas? Lessons from Multi-Agent Collaboration
+
+Authors: Nuo Chen, Yicheng Tong, Jiaying Wu, Minh Duc Duong, Qian Wang, Qingyun Zou, Bryan Hooi, Bingsheng He
+Affiliation: National University of Singapore (NUS)
+
+Poster number: WS 159
+
+Website: https://rateyourproposal.ai (Eval your own proposal)
+
+Overview:
+Single-Agent Limits (The Solitary Bottleneck):
+- Bounded Knowledge & Bias
+- Limited Strategic Vision
+- Lack of Integration
+
+Multi-Agent Collaboration (The Collective Advantage):
+- Cognitive Diversity
+- Debate & Synthesis
+- Real-World Dynamics
+
+Idea Generation Pipeline & Framework:
+- Agent Team Construction
+- Interdisciplinary Collaboration
+- Multi-round Discussion
+- Final Synthesis
+- Independent Reviewer Panel
+
+Results (1-10 Scale) & Insights:
+- MULTI-AGENT > SOLITARY: Multi-agent systems have clear performance advantage over single-agent approaches in idea quality and novelty
+- LEADERSHIP = CATALYST: Structured leadership within agent teams significantly boosts efficiency and coherence of generated ideas
+- DIVERSITY + EXPERTISE: Team configurations matter
+
+Summary: This poster demonstrates that multi-agent collaboration produces higher quality scientific ideas than single-agent approaches, with structured leadership and diverse expertise being key factors in idea generation success.

@@ -1,0 +1,6 @@
+POSTER: HuiduRep: A Robust Self-Supervised Framework for Learning Neural Representations from Extracellular Recordings
+
+Authors: Fang Cao, Zixuan Feng, Jixing Zhang, Wei Shi
+Affiliation: Beijing University of Posts and Telecommunications
+
+The poster presents HuiduRep, a self-supervised framework for learning neural representations from extracellular recordings (spike sorting). The framework includes components for input spike processing, encoders, and various analysis modules for neural signal representation learning.

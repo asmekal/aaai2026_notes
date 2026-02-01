@@ -1,0 +1,10 @@
+SLIDE: The Big Question - Fully Automated Future
+
+Organization: Meta (indicated by Meta logo)
+
+Key points:
+- The Vision: Advertisers simply provide goals and a budget
+- The "Black Box": AI systems would then autonomously manage the entire pipeline: creative, targeting, optimization, and measurement
+- The Risk: While promising simplicity and speed, critics warn this could remove transparency and human oversight, potentially displacing agencies and in-house teams
+
+Summary: This slide discusses the vision of a fully automated advertising future where advertisers only provide goals and budget while AI manages everything, while noting concerns about loss of transparency and human oversight.

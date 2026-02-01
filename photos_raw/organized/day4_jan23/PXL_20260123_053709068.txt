@@ -1,0 +1,6 @@
+POSTER: SciDataMAS: LLM-Driven MAS for Scientific Data Management
+
+Authors: Alexander Sachuk, Vyacheslav Chukanov, Ekaterina Pchitskaya
+Affiliation: Peter the Great St. Petersburg Polytechnic University
+
+Summary: This poster presents SciDataMAS, a multi-agent system for scientific data management. The system addresses data lake structure, metadata design (pre-capturing and post-capturing fields), and MAS architecture for automatic metadata fields generation and data retrieval workflows. Evaluation was performed using GPT-4o, GPT-5-mini, and Mistral models.

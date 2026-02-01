@@ -1,0 +1,13 @@
+POSTER: EchoGen: Cycle-Consistent Learning for Unified Layout-Image Generation and Understanding
+
+Authors: Kai Zou, Hongbo Liu, Dian Zheng, Jianxiong Gao, Zhiwei Zhao, Bin Liu
+Affiliations: USTC, Tongji University, SYSU, FDU, HFUT, Anhui Prov. Key Lab of Digital Security
+
+Conference: AAAI 2026
+
+Key contributions:
+- Unified architecture handling both Layout-to-Image (L2I) and Image-to-Layout (I2L) within a single model
+- Progressive training from parallel pre-training to cycle-consistent reinforcement learning
+- Self-supervised RL using grounding discrepancy as reward
+
+The paper proposes EchoGen, a unified autoregressive transformer that jointly optimizes both layout-to-image generation and image grounding tasks through a novel 3-stage training pipeline involving parallel multi-task pre-training, dual joint optimization, and cycled reinforcement learning.

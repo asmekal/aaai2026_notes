@@ -1,0 +1,8 @@
+POSTER: StrokeFusion: Vector Sketch Generation via Joint Stroke-UDF Encoding and Latent Sequence Diffusion
+
+Authors: Jin Zhou, Yi Zhou, Hongliang Yang, Pengfei Xu, Hui Huang
+Affiliation: College of Computer Science and Software Engineering, Shenzhen University
+
+Summary: StrokeFusion unifies raster-level semantics and vector stroke geometry via joint stroke-UDF encoding for coherent global layouts and precise local trajectories. The method introduces a stroke-level latent diffusion framework that produces high-quality, readable vector sketches with clean and consistent stroke structure.
+
+GitHub: https://github.com/doudlin404/StrokeFusion

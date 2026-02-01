@@ -1,0 +1,11 @@
+SLIDE: Open-Ended Search: What goes Wrong?
+
+Key points:
+- Fails to spot fatal flaws
+- Builds on insignificant / wrong findings (compounding)
+- Unimaginative (repetitive)
+- Fails to spot anomalies and pivot
+
+Affiliation: AI2
+
+Summary: This slide discusses problems with open-ended search in AI systems, highlighting issues like missing critical flaws, building on wrong findings, being unimaginative, and failing to identify and act on anomalies.

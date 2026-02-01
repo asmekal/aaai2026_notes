@@ -1,0 +1,13 @@
+POSTER: RCAFlow: A Workflow-Informed Hierarchical Planning Multi-Agent System for Root Cause Analysis
+
+Authors: Yufei Gao, Zhengong Cai, Bowei Yang
+Affiliation: Zhejiang University
+
+Poster numbers: 311, 312
+
+Key contributions:
+- Multi-agent framework integrating structured knowledge base, hierarchical task planning, modular execution, and self-reflection for RCA in complex cloud systems
+- Git-inspired branching mechanism and hierarchical coordination for reasoning paths
+- Workflow-Informed Task Planning, Branch-Enhanced Hierarchical Coordinator, and State-Aware Task Execution
+
+RCAFlow achieves state-of-the-art performance on the RootCLS benchmark, consistently achieving the highest success rate across all datasets with GPT-4o and DeepSeek-V3 backbones.

@@ -1,0 +1,9 @@
+POSTER: HiveMind: Contribution-Guided Online Prompt Optimization of LLM Multi-Agent Systems
+
+Authors: Yihan Xia, Taotao Wang*, Shengli Zhang, Zhangyuhua Weng, Bin Cao, Soung Chang Liew
+Affiliations:
+- College of Electronic and Information Engineering, Shenzhen University
+- School of Information and Communication Engineering, Beijing University of Posts and Telecommunications
+- Department of Information Engineering, The Chinese University of Hong Kong
+
+Summary: This paper proposes HiveMind, a self-adaptive framework for optimizing LLM multi-agent collaboration through autonomous refinement. Key innovations include CG-OPO (Contribution-Guided Online Prompt Optimization) and DAG-Shapley for efficient contribution measurement. The system was evaluated on stock trading tasks using GLM-4-Flash across Bull/Bear markets.

@@ -1,0 +1,5 @@
+SLIDE: WMAC 2025 presentation slide
+
+Content: The slide shows a workflow or pipeline diagram with multiple processing steps involving images of products/packaging. The slide appears to demonstrate some kind of visual processing or generation pipeline with green annotation boxes explaining each step.
+
+Summary: This appears to be a workflow diagram from a WMAC 2025 presentation showing an image processing or generation pipeline, though specific text details are not clearly legible in the image.

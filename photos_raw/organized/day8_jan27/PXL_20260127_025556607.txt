@@ -1,0 +1,19 @@
+POSTER: Small Models - Right for the Wrong Reasons: Process Verification for Trustworthy Agents
+
+Authors: Laksh Advani
+Affiliation: University of Colorado Boulder
+Email: laksh.advani@colorado.edu
+
+Key points:
+- Core Problem: Small language models (<10B parameters) frequently produce correct outputs using logically flawed internal reasoning
+- RWR Prevalence: 50-69% of correct answers contain reasoning failures that standard accuracy benchmarks fail to detect
+- Deployment Risk: These latent errors compound during autonomous agent tasks, leading to catastrophic system failure
+- Case Study example: Task "Calculate 15% of 80" - Model multiplies 80 by 0.2 instead of 0.15, gets Result: 12 (numerically correct somehow, logically flawed)
+- Data Analysis & Solution Refinement: Analyzed ~11k reasoning traces using RIS (Reasoning Integrity Score) scoring
+- Benchmark Coverage: Evaluated on GSM8K Math, HotpotQA Multi-hop, and ARC (Commonsense)
+- Interventions: Tested RAG, Self-Critique, and Verification Prompts to detect flawed reasoning
+- The Trust Alarm: Created a distilled MLP classifier to detect flawed reasoning (SRIS < 0.85) in pseudo real-time
+- Detection Accuracy: Achieved a 0.86 F1-score and 0.88 precision in identifying flawed traces
+- Operational Efficiency: 100x faster than LLM judging with 5-10ms latency
+
+Summary: This research addresses the problem of small language models producing correct answers through flawed reasoning (50-69% of cases), proposing a Trust Alarm system using a distilled MLP classifier that achieves 0.86 F1-score for real-time detection of reasoning failures in autonomous agents.

@@ -1,0 +1,14 @@
+SLIDE: Deep Dive on Empowerment: Introducing ACAI
+
+Organization: Google DeepMind
+
+Key points:
+- Developed by Google with DeepMind and Oxford, it treats AI as a co-creator
+- It's designed for novice users like Small Business Owners (SBOs) to create brand-aligned advertisements
+- The core idea is to solve the "prompting gap" and the "generic AI" problem that plagues many SBOs
+
+Reference paper shown: "ACAI for SBOs: AI Co-creation for Advertising and Inspiration for Small Business Owners"
+arXiv preprint arXiv:2503.06719 (2025)
+Authors: Kamattak, Iliinicho, et al.
+
+Summary: This slide introduces ACAI, a Google DeepMind project developed with Oxford that enables small business owners to create brand-aligned advertisements using AI as a co-creator, addressing the prompting gap and generic AI output problems.

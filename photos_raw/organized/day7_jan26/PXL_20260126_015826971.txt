@@ -1,0 +1,11 @@
+SLIDE: AiraXiv: The First Open-Access Archive Platform for AI-Generated Research
+
+Key features:
+- AI-Generated Papers section
+- Open access and archiving of AI-generated research
+- Large reviewer models can provide peer review feedbacks
+- "AI manages the flood of mixed-quality AI-generated papers, filtering high-quality research back to the human community"
+
+Website: https://airaxiv.com
+
+Summary: AiraXiv is presented as the first open-access archive platform specifically for AI-generated research, featuring AI-based peer review to filter and manage the quality of AI-generated papers before presenting them to the human research community.

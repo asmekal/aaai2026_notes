@@ -1,0 +1,38 @@
+POSTER: Verification-Guided Context Optimization for Tool Calling via Hierarchical LLMs-as-Editors
+
+Authors: Henger Li, Shuangjie You, Flavio Di Palo, Yiyue Qian, Ayush Jain
+Affiliation: Amazon SPX AI Lab
+
+Institution: Amazon Science
+
+Sections:
+1. Motivation: The Tool-Context Gap
+   - Human-LLM Mismatch: Tool documentation is authored for human readers, leading to systematic misinterpretation by LLM agents
+   - Enterprise Scale: Real-world platforms manage hundreds of APIs with overlapping intents
+   - Dominant Failure Mode: Most agent failures arise from context mismatch rather than reasoning limits
+   - Goal: Automatically refine tool context using verifiable execution feedback
+
+2. Problem Setting
+   - Single-turn, large-scale tool calling
+   - Strict schema and execution correctness
+   - No model retraining or online intervention
+
+3. Hierarchical Optimization (three levels)
+   - Retrieval Level (D_r): Optimizes KB summaries
+   - Tool Level (D_t): Rewrites tool descriptions
+   - Parameter Level (D_p): Clarifies schema types, constraints, and valid examples
+
+4. VGCO Framework & Overview - closed-loop, offline framework
+
+5. Guided Editor Design
+   - State-Aware, Action-Constrained, Reward-Guided
+
+6. Main Results: xLAM Benchmark (comparing Claude-4, Claude-4.5, Llama-3.3 with VGCO improvements)
+
+7. Enterprise Impact
+   - Scales to hundreds of tools
+   - Fully offline, zero inference-time latency
+   - Model-agnostic and domain-adaptive
+   - ~50% reduction in engineering and scientist effort
+
+Summary: This poster presents VGCO, a verification-guided context optimization framework that uses hierarchical LLM editors to automatically refine tool documentation, achieving significant improvements on tool-calling benchmarks with ~50% reduction in engineering effort.
