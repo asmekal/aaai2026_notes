@@ -1,52 +1,5 @@
 # AAAI 2026 Insights
 
-## All Observations (unsorted)
-
-### Multi-Agent Design
-4. **Topology design matters but heavy compute** - autoregressive graph generation. Source: ARG-Designer (agentic.md)
-
-### Memory & Planning
-6. **Save intent alongside raw data** - improves retrieval. Source: MemGuide (agentic.md)
-
-### Long-Running Agents
-11. **Boredom/retention modeling** - 2-line model > 1-line. Useful for games, long interactions. Source: Learning User Boredom (agentic.md)
-12. **Specialist subagents** - very good at their thing, learn in-context. Related to Ilya mention. Source: misc notes (talks)
-
-### Prompting & Tooling
-17. **Auto-tune docs for tool calls** - reduce syntax failures. Source: Verification-Guided (agentic.md)
-
-### Evaluation & Quality
-18. **Quality sub-dimensions** - stability, composition, fidelity. For DPO/cherry-picking/prompting. Source: VisionReward (other.md)
-19. **Group papers by relevance type** - bio refs, diffusion refs separately. Source: Verification Burden (agentic.md)
-20. **Entropy-based retrieval** - high-entropy may be more important than just similarity. Source: Scalable Strategies (agentic.md)
-
-### Training Tricks
-21. **T-LoRA: SVD initialization** - single-image LoRA without overfitting. A - SVD(frozen) + SVD(trainable). Source: T-LoRA (other.md)
-22. **TARA: token-aware LoRA** - restrict to respective rare tokens for composition. Source: TARA (other.md)
-23. **TI-UCB** - bandit for LLM arms that improve over time. Source: Bandits workshop (talks)
-24. **Process rewards generalize** - math → code, learns thinking patterns. Best-of-n better with limited compute. Source: LongCat (agentic.md)
-25. **Dynamic reward weighting** - adherence vs style on the fly. Source: RLMR (agentic.md)
-
-### Research Automation
-28. **Open question: minimize human review buffer** - for overnight experiments. Source: AI4Research (talks)
-
-### Human-AI Collaboration
-29. **Centaurus collapse** - don't degrade into slop you don't understand. Source: Centaurus keynote (talks)
-
-### Misc Ideas
-32. **LLMs biased toward mental tasks** - humans pick social/physical, AI picks mental. Source: Mind the Gap (agentic.md)
-33. **Template reconstruction from images** - unsolved problem, good toy task. Source: tg notes (talks)
-34. **Annotate tables first, then reuse** - for large spreadsheets. Source: SheetBrain (agentic.md)
-35. **Classic OCR + LLM for precise localization** - qwen alone not deterministic. Source: VIG-LLM (agentic.md)
-
-### Reading List
-37. "Where Good Ideas Come From" - Steven Johnson
-38. "The Structure of Scientific Revolutions" - Kuhn
-39. DeepMind AI Co-Scientist paper
-40. Google ads creation paper
-
----
-
 ## Sorted
 
 ### Multiagent
@@ -59,6 +12,9 @@
 - **Diagonal plans** - more detail near-term, loose later. Reusable beyond diffusion. Source: Temporal Diffusion (other.md)
 - **Auto-curriculum learning** - agent specifies subtasks if main task too hard. Source: Peter Stone keynote (talks)
 - **Dynamic plans for long agents** - initial tasks = exploration, rest emerges. Source: misc notes (talks)
+- **Save intent alongside raw data** - improves retrieval. Source: MemGuide (agentic.md)
+- **Learning "thinking skills"** - combine thinking approaches via MCTS, use surviving combinations. Like skills vs domain knowledge. Source: AStar (agentic.md)
+  - Process rewards generalize math → code, learns thinking patterns. Best-of-n better with limited compute. Source: LongCat (agentic.md)
 
 ### Models capabilities
 
@@ -80,6 +36,8 @@
   - In equal multi-agent setups, agents obey others even if it leads to defeat
   - Source: CoSMAC benchmark (agentic.md)
 
+- **LLMs biased toward mental tasks** - humans pick social/physical, AI picks mental. Source: Mind the Gap (agentic.md)
+
 ### Tasks
 
 - **Survey generation still below human level**
@@ -98,9 +56,51 @@
 - **Visual instructions > text for labeling** - attach image/PDF of instruction. Source: B5 session (talks)
 - **Cropping/zoom for iterative refinement** - show original + cropped to next step. Source: tg notes (talks)
 - **Analyze-then-generate** - prompt to analyze image attributes first, then generate. Better without training. Source: MM-R1 (other.md)
+- **Quality sub-dimensions** - stability, composition, fidelity. For DPO/cherry-picking/prompting. Source: VisionReward (other.md)
 
 ### Open questions
 
 - **"If only we can make models not hallucinate"** - would be transformative. Source: misc quote (talks)
-- **Proactiveness tradeoffs** - agent takes initiative vs just reacts. Source: May Fung talk (talks)
+
+### Useful agentic capabilities
+
 - **Dynamic communication strategies** - loops shouldn't be rigid. Source: May Fung talk (talks)
+- **Boredom/retention modeling** - 2-line model > 1-line. Useful for games, long interactions. Source: Learning User Boredom (agentic.md)
+- **Specialist subagents** - very good at their thing, learn in-context. Related to Ilya mention. Source: misc notes (talks)
+
+### Centaurus systems
+
+- **Centaurus collapse** - don't degrade into slop you don't understand. Source: Centaurus keynote (talks)
+- **Minimize human review buffer** - for overnight experiments. Source: AI4Research (talks)
+- **Proactiveness tradeoffs** - agent takes initiative vs just reacts. Source: May Fung talk (talks)
+
+---
+
+# misc (unimportant)
+
+### Multi-Agent Design
+- **Topology design matters but heavy compute** - autoregressive graph generation. Source: ARG-Designer (agentic.md)
+
+### Prompting & Tooling
+- **Auto-tune docs for tool calls** - reduce syntax failures. Source: Verification-Guided (agentic.md)
+
+### Evaluation & Quality
+- **Group papers by relevance type** - bio refs, diffusion refs separately. Source: Verification Burden (agentic.md)
+- **Entropy-based retrieval** - high-entropy may be more important than just similarity. Source: Scalable Strategies (agentic.md)
+
+### Training Tricks
+- **T-LoRA: SVD initialization** - single-image LoRA without overfitting. A - SVD(frozen) + SVD(trainable). Source: T-LoRA (other.md)
+- **TARA: token-aware LoRA** - restrict to respective rare tokens for composition. Source: TARA (other.md)
+- **TI-UCB** - bandit for LLM arms that improve over time. Source: Bandits workshop (talks)
+- **Dynamic reward weighting** - adherence vs style on the fly. Source: RLMR (agentic.md)
+
+### Misc Ideas
+- **Template reconstruction from images** - unsolved problem, good toy task. Source: tg notes (talks)
+- **Annotate tables first, then reuse** - for large spreadsheets. Source: SheetBrain (agentic.md)
+- **Classic OCR + LLM for precise localization** - qwen alone not deterministic. Source: VIG-LLM (agentic.md)
+
+### Reading List
+- "Where Good Ideas Come From" - Steven Johnson
+- "The Structure of Scientific Revolutions" - Kuhn
+- DeepMind AI Co-Scientist paper
+- Google ads creation paper
