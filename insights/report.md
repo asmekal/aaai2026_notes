@@ -1,5 +1,66 @@
 # AAAI 2026 Insights
 
+## All (unsorted)
+
+### From talks_and_sessions.md
+1. **Double Thompson Sampling for annotation** - top-2 TS to select examples for human annotation, avoids stuck loops. Source: Bandits workshop
+2. **Human desires and fears dimension** - important for education/motivation, any human-facing system. Source: Squirrel AI keynote
+3. **New agent per new issue** - add agent when new direction identified, merge similar later. Source: May Fung talk
+4. **Record human performance for optimization** - record sessions with AI judges to optimize performance, not just interviews. Source: Bary Huang talk
+5. **Idea evaluation with supporting evidence** - evaluate ideas with evidence, not in vacuum, likely improves ranking. Source: AI4Research
+6. **Hierarchical prompt decomposition** - list system parts hierarchically, suggest improvements in isolation → more ideas. Source: AI4Research
+7. **Order of magnitude improvements** - need 10x ideas, not 0.5% on one dataset. Source: AI4Research
+8. **AIxiv platform** - AI-written and peer-reviewed papers, had conference in 2025. Source: AI4Research
+9. **Red light/green light thinking** - green = brainstorm, red = filter. Source: Centaurus keynote
+10. **Model specialization in teams** - models may have different expertise (med vs math). Source: MAS oral
+11. **Fast/slow visual processing** - rough understanding of whole + detailed focus area, like human vision. Source: tg notes
+
+### From posters_and_orals.md
+12. **Self-consistency for solution correctness** - generate few solutions, check similarity for confidence (~1/3 cases consistently wrong though). Source: posters_and_orals.md
+13. **Verification between edits** - VLM verification that each step didn't break previous. Source: X-Planner
+14. **Multi-agent roles increase diversity** - specific roles → more diverse and higher quality ideas. Source: Beyond Brainstorming
+
+### From agentic.md (missing)
+15. **Scalable Graph Reasoning** - divide & conquer with subagent per node, exchange messages with neighbors, doesn't degrade on 1k+ nodes. Source: agentic.md
+16. **SAMKE** - self-optimizing system for meta-knowledge discovery. Source: agentic.md
+17. **MARS** - multi-agent prompt optimization with Socratic guidance. Source: agentic.md
+18. **AgentSwift** - finding MAS under budget constraints with RL. Source: agentic.md
+19. **Auditing Benchmarks** - multi-agent slightly better for safety (not dramatic). Source: agentic.md
+20. **Research Mentorship** - proactive teacher agent design (rough/basic). Source: agentic.md
+21. **Polaris** - complex method for complex enterprise queries, vibe-coded with tuned prompts. Source: agentic.md
+22. **Unified Theoretical Framework** - way to think about research agents (no experiments). Source: agentic.md
+23. **LOOM** - personalized proactive LLM tutor design. Source: agentic.md
+24. **From Agentic to Autonomous** - high-level thoughts on complex agents, important components. Source: agentic.md
+25. **LLM Collaboration with RL** - training multiagent with RL. Source: agentic.md
+26. **SAPO** - self-adaptive process optimization for small reasoners. Source: agentic.md
+27. **Xtra-GPT** - context-aware academic paper revision. Source: agentic.md
+28. **SciDataMAS** - MAS for messy scientific data management. Source: agentic.md
+
+### From other.md (missing)
+29. **StrokeFusion** - useless beyond toy 20 ugly strokes. Source: other.md
+30. **Sketch-HARP** - another sketch gen working with few strokes only. Source: other.md
+31. **EchoGen** - layout2image and back (autoregressive, not diffusion). Source: other.md
+32. **ImagerySearch** - steering video diffusion with VLM feedback. Source: other.md
+33. **DragNeXt** - interesting UX for drag-based editing, requires custom modeling. Source: other.md
+34. **MCIE** - LLM decomposition into bbox + sequential edits. Source: other.md
+35. **RetouchAgent** - MLLM agent for retouching, vibe-coded. Source: other.md
+36. **PerTouch** - VLM-driven retouch agent, vibe-coded. Source: other.md
+37. **InterCoser** - diffusion for 3D character wearable objects. Source: other.md
+38. **CoMA** - multi-modal agents for 3D human motion generation. Source: other.md
+39. **StoryBox** - multi-agent simulation in virtual env for long-form stories. Source: other.md
+40. **FilmSceneDesigner** - procedural film scene generation. Source: other.md
+41. **SlideTailor** - slide personalization via prev examples + templates. Source: other.md
+42. **HuiduRep** - random poster, just funny. Source: other.md
+43. **DeepResearcher** - vibe approach for reports/infographics. Source: other.md
+44. **E-commerce Generation** - synthetic data for digital products. Source: other.md
+
+### Reading List (missing)
+45. "Multi-Agent Reinforcement Learning: Foundations and Modern Approaches" - Albrecht, Christianos, Schafer
+46. "ACAI for SBOs" - Google DeepMind + Oxford (full ads creation paper)
+47. AiraXiv - AI-generated research platform
+
+---
+
 ## Sorted
 
 ### Multiagent
