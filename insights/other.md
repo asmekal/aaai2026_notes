@@ -75,7 +75,7 @@
 ## Retouch Agents
 
 ### RetouchAgent: Towards Interactive and Explainable Image Retouching with MLLM Agents
-- (chinese author who collapsed in front of questions) - vibe-coded research (tools are some basic adjustments in brightness/etc. I didn't figure out on the spot how do they get training data but can look in the paper)
+- (author couldn't clarify details at poster) - vibe-coded research (tools are some basic adjustments in brightness/etc. I didn't figure out on the spot how do they get training data but can look in the paper)
 
 ![](../photos_raw/organized/day4_jan23/PXL_20260123_050948393.jpg)
 
@@ -118,7 +118,7 @@
 
 ### SlideTailor: Personalized Presentation Slide Generation for Scientific Papers
 - just example paper which works with visual data (they added extra input and didn't innovate anything. I asked how they handled badly stylized text but looks like just slight prompting to give similar length + likely cherrypicking), might be useful for literature sources
-- (from main notes) they just took baseline which made slides via api and added extra conditions (prev pairs of (paper, slides) the user made earlier and/or company template). for the text they just ask llm to match lengths approximately to not produce any issues (I asked on apis/recognizing things on the image but got only very basic replies which were beyond obvious anyway)
+- (from main notes) they just took baseline which made slides via api and added extra conditions (prev pairs of (paper, slides) the user made earlier and/or company template). for the text they just ask llm to match lengths approximately to not produce any issues (I asked on apis/recognizing things on the image but the answers were fairly basic)
 
 ![](../photos_raw/organized/day3_jan22/PXL_20260122_050442018.jpg)
 

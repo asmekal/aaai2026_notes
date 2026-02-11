@@ -8,7 +8,7 @@
 ![](../photos_raw/organized/day1_jan20/PXL_20260120_035043385.jpg)
 
 ### HiveMind: Contribution-Guided Online Prompt Optimization of LLM Multi-Agent Systems
-- (the chinese guy who couldn't answer questions and asked to write him on emain) - llm to determine which of the subagent is the weakest and when remove/optimize these parts (the overall idea is valid though don't trust the implementation being reliable in reality. would work better once llms improve further though)
+- (author referred to email for follow-up questions) - llm to determine which of the subagent is the weakest and when remove/optimize these parts (the overall idea is valid though don't trust the implementation being reliable in reality. would work better once llms improve further though)
 
 ![](../photos_raw/organized/day4_jan23/PXL_20260123_044917393.jpg)
 
@@ -146,7 +146,7 @@
 
 ### LOOM: Personalized Learning Informed by Daily LLM Conversations Toward Long-Term Mastery...
 - one of the ways on personalized education (learning/tutor), kind of not very different from the app. early work but maybe interesting ideas/thoughts
-- (from main notes) just a rough idea of how llm tutor which is proactive may look like (phylosophising by master student - not anything deep)
+- (from main notes) just a rough idea of how llm tutor which is proactive may look like (early-stage work, not very deep yet)
 
 ![](../photos_raw/organized/day8_jan27/PXL_20260127_031454252.jpg)
 

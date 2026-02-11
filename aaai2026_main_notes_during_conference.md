@@ -7,12 +7,12 @@ tue (workshops 2)
 - MAS oral1
 	- problem was how to decide on multi agent collaboration graph
 	- The method was to have 1-1 chats between different models to see which ones are closely aligned - when use some threshold to do the edge when kind of cluster the graph. The clusters are teams.
-	- I asked if it made sense to just keep 1 team member for simplicity - the guy probably didn't understand but his point was potentially (don't think really) the models have different specializations (eg med+math).
+	- I asked if it made sense to just keep 1 team member for simplicity - the answer wasn't fully clear but his point was potentially (don't think really) the models have different specializations (eg med+math).
 	- The hypothesis (unchecked as for me) is that if models have more disagreement it's not very productive/good (can be just the opposite from my intuition)
 	- the idea of agent clustering & the hypothesis on agreement/disagreement influencing productivity are potentially useful
 - posters
 	- ViG-LLM (has photo) - they had some mix of classic cv & qwen for precise localization of text on the image (author said qwen itself is not deterministic and would miss some of the time). not sure if their approach is smart/optimal but can ask llm
-	- LOOM (has photo) - just a rough idea of how llm tutor which is proactive may look like (phylosophising by master student - not anything deep)
+	- LOOM (has photo) - just a rough idea of how llm tutor which is proactive may look like (early-stage work, not very deep yet)
 
 mon (workshops 1)
 
@@ -66,7 +66,7 @@ thr (main conference)
 - (one of the posters - ‘mind the gap’) llms if promped free-form has their biases for task choice vs humans (in particular humans would choose social and physical things mostly while ai would barely do any of both and pick mostly just mental things)
 - (X-Planner poster) sequential edits from user free-form instruction (they do llm decomposition for specifying individual instructions + mask [mask is generated via instance segmentation based on prompt as well, in case of global edit - mask is entire image]). his example was nano banana pro and it still fails in some cases. they also do verifications that each step didn’t break things while editing stuff (vlm based). I asked how many edits - said 3-5 edits max (they just didn’t try more). also he said on ‘performance degrades after many repetitions’ - his guess was that it’s length of chat with nano banana (prev imgs disturbing things), but need to check - not in our case there will be such thing anyway
 - (‘beyond ReAct’ poster) so instead of action->feedback->action->… they generate plan first (kinda like generate rough algorithm) and this presumably helps somewhat
-- (‘slidetailor’ - poster on personalized slides) they just took baseline which made slides via api and added extra conditions (prev pairs of (paper, slides) the user made earlier and/or company template). for the text they just ask llm to match lengths approximately to not produce any issues (I asked on apis/recognizing things on the image but got only very basic replies which were beyond obvious anyway)
+- (‘slidetailor’ - poster on personalized slides) they just took baseline which made slides via api and added extra conditions (prev pairs of (paper, slides) the user made earlier and/or company template). for the text they just ask llm to match lengths approximately to not produce any issues (I asked on apis/recognizing things on the image but the answers were fairly basic)
 - (random poster) said to check how likely solution is correct can be done via self-consistency (a few solutions are similar to each other). though he said around 1/3 of all cases in his tests are just consistently wrong. also it’s not so easy to do for open-ended coding. so doesn’t feel useless directly at least
 
 wed (workshop of llm+bandits)
@@ -82,7 +82,6 @@ tue (first day of workshops)
 B5
 
 first invited talk - (may) fung
-- said she’s open to talk when she arrives finally
 - proactiveness (agent not just reacts to the environment but takes initiative to achieve it’s goal - there’s tradeoff but useful property)
 - random idea - maybe starting from adding new agent every time you see new issue/direction ignored. [and there’d be some kind of merge step later to combine similar criteria to less agents]
 - I like one of her questions for future research (how to adapt communication strategy in multi-agent system dynamically depending on the task? i.e. the loop/scheme shouldn’t be rigid in theory and would be dynamically defined. I think there’s simple baseline, not sure about more advanced solution make sense before we have really really a lot of data to test this on. so in practice most would regress to baseline [which is vybe-decide ones from human / ai perspective - common sense definition basically])

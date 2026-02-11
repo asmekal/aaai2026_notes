@@ -51,7 +51,6 @@
 ### First invited talk - (May) Fung
 
 From main notes:
-- said she's open to talk when she arrives finally
 - proactiveness (agent not just reacts to the environment but takes initiative to achieve it's goal - there's tradeoff but useful property)
 - random idea - maybe starting from adding new agent every time you see new issue/direction ignored. [and there'd be some kind of merge step later to combine similar criteria to less agents]
 - I like one of her questions for future research (how to adapt communication strategy in multi-agent system dynamically depending on the task? i.e. the loop/scheme shouldn't be rigid in theory and would be dynamically defined. I think there's simple baseline, not sure about more advanced solution make sense before we have really really a lot of data to test this on. so in practice most would regress to baseline [which is vybe-decide ones from human / ai perspective - common sense definition basically])
@@ -183,7 +182,7 @@ From main notes:
 ### MAS oral1 (from main notes)
 - problem was how to decide on multi agent collaboration graph
 - The method was to have 1-1 chats between different models to see which ones are closely aligned - when use some threshold to do the edge when kind of cluster the graph. The clusters are teams.
-- I asked if it made sense to just keep 1 team member for simplicity - the guy probably didn't understand but his point was potentially (don't think really) the models have different specializations (eg med+math).
+- I asked if it made sense to just keep 1 team member for simplicity - the answer wasn't fully clear but his point was potentially (don't think really) the models have different specializations (eg med+math).
 - The hypothesis (unchecked as for me) is that if models have more disagreement it's not very productive/good (can be just the opposite from my intuition)
 - the idea of agent clustering & the hypothesis on agreement/disagreement influencing productivity are potentially useful
 

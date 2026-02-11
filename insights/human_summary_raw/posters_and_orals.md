@@ -30,7 +30,7 @@
 - (one of the posters - 'mind the gap') llms if promped free-form has their biases for task choice vs humans (in particular humans would choose social and physical things mostly while ai would barely do any of both and pick mostly just mental things)
 - (X-Planner poster) sequential edits from user free-form instruction (they do llm decomposition for specifying individual instructions + mask [mask is generated via instance segmentation based on prompt as well, in case of global edit - mask is entire image]). his example was nano banana pro and it still fails in some cases. they also do verifications that each step didn't break things while editing stuff (vlm based). I asked how many edits - said 3-5 edits max (they just didn't try more). also he said on 'performance degrades after many repetitions' - his guess was that it's length of chat with nano banana (prev imgs disturbing things), but need to check - not in our case there will be such thing anyway
 - ('beyond ReAct' poster) so instead of action->feedback->action->… they generate plan first (kinda like generate rough algorithm) and this presumably helps somewhat
-- ('slidetailor' - poster on personalized slides) they just took baseline which made slides via api and added extra conditions (prev pairs of (paper, slides) the user made earlier and/or company template). for the text they just ask llm to match lengths approximately to not produce any issues (I asked on apis/recognizing things on the image but got only very basic replies which were beyond obvious anyway)
+- ('slidetailor' - poster on personalized slides) they just took baseline which made slides via api and added extra conditions (prev pairs of (paper, slides) the user made earlier and/or company template). for the text they just ask llm to match lengths approximately to not produce any issues (I asked on apis/recognizing things on the image but the answers were fairly basic)
 - (random poster) said to check how likely solution is correct can be done via self-consistency (a few solutions are similar to each other). though he said around 1/3 of all cases in his tests are just consistently wrong. also it's not so easy to do for open-ended coding. so doesn't feel useless directly at least
 
 ---
@@ -39,13 +39,13 @@
 
 ![PXL_20260123_040005752.jpg](../../photos_raw/organized/day4_jan23/PXL_20260123_040005752.jpg) - vibe approach on how to add reports/infographics
 
-![PXL_20260123_044917393.jpg](../../photos_raw/organized/day4_jan23/PXL_20260123_044917393.jpg) - (the chinese guy who couldn't answer questions and asked to write him on emain) - llm to determine which of the subagent is the weakest and when remove/optimize these parts (the overall idea is valid though don't trust the implementation being reliable in reality. would work better once llms improve further though)
+![PXL_20260123_044917393.jpg](../../photos_raw/organized/day4_jan23/PXL_20260123_044917393.jpg) - (author referred to email for follow-up questions) - llm to determine which of the subagent is the weakest and when remove/optimize these parts (the overall idea is valid though don't trust the implementation being reliable in reality. would work better once llms improve further though)
 
 ![PXL_20260123_045555336.jpg](../../photos_raw/organized/day4_jan23/PXL_20260123_045555336.jpg) - they generate proper objects the character can wear (diffusion generative). not useful by itself but maybe save for ref
 
 ![PXL_20260123_045926622.jpg](../../photos_raw/organized/day4_jan23/PXL_20260123_045926622.jpg) - interesting ux for image editing (also leads you to broader thinking). requires custom modeling though and realtime is hard via some service/etc
 
-![PXL_20260123_050948393.jpg](../../photos_raw/organized/day4_jan23/PXL_20260123_050948393.jpg) - (chinese author who collapsed in front of questions) - vibe-coded research (tools are some basic adjustments in brightness/etc. I didn't figure out on the spot how do they get training data but can look in the paper)
+![PXL_20260123_050948393.jpg](../../photos_raw/organized/day4_jan23/PXL_20260123_050948393.jpg) - (author couldn't clarify details at poster) - vibe-coded research (tools are some basic adjustments in brightness/etc. I didn't figure out on the spot how do they get training data but can look in the paper)
 
 ![PXL_20260123_053709068.jpg](../../photos_raw/organized/day4_jan23/PXL_20260123_053709068.jpg) - retrieval system from db (biggest challenge was to structure it properly because data is messy in that lab). just for reference in other, not very insightful
 
@@ -149,4 +149,4 @@
 ### From main notes (day 8 posters)
 
 - ViG-LLM (has photo) - they had some mix of classic cv & qwen for precise localization of text on the image (author said qwen itself is not deterministic and would miss some of the time). not sure if their approach is smart/optimal but can ask llm
-- LOOM (has photo) - just a rough idea of how llm tutor which is proactive may look like (phylosophising by master student - not anything deep)
+- LOOM (has photo) - just a rough idea of how llm tutor which is proactive may look like (early-stage work, not very deep yet)
