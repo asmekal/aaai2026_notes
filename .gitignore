@@ -1,8 +1,5 @@
 *.pdf
-*.jpg
-*.jpeg
-*.png
-*.MP.jpg
 .DS_Store
 .claude
 venv/
+photos_raw/original/
