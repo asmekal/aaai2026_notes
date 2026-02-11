@@ -7,7 +7,7 @@ overview (tutorials/workshops/etc)
 
 topics (learn what others do)
 - visual agents (making/editing videos/images with complex structure)
-- anything about anime (anything useful people are doing there in research/engineering) - connect with people as well
+- anything about anime/animation (anything useful people are doing there in research/engineering)
 - planner-like systems (self-improving agents operating on some weak signals like social media engagement or ads conversions)
 - coding agents which actually work
     - if people are doing anything - specific things they worked on / how exactly it saves time. what’s the complexity of the problems it helps with?

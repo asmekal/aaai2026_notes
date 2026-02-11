@@ -41,6 +41,7 @@
   - ![](../photos_raw/organized/day3_jan22/PXL_20260122_070645866.jpg)
 
 - **Regression to mean** - full autonomy → long tails disappear. Mitigate with conditional prompting. Source: Centaurus keynote (talks)
+  - ![](../photos_raw/organized/day7_jan26/PXL_20260126_080329248.jpg)
 
 - **Agents are too obedient in decentralized systems**
   - In equal multi-agent setups, agents obey others even if it leads to defeat
@@ -52,41 +53,53 @@
 ## Agentic AI
 
 - **Learning "thinking skills"** - combine thinking approaches via MCTS, use surviving combinations. Like skills vs domain knowledge. Source: AStar (agentic.md)
+  - ![](../photos_raw/organized/day3_jan22/PXL_20260122_045211798.MP.jpg)
   - Process rewards generalize math → code, learns thinking patterns. Best-of-n better with limited compute. Source: LongCat (agentic.md)
+    - ![](../photos_raw/organized/day6_jan25/PXL_20260125_052942384.jpg)
 
 - planning
   - **Plan-first > reactive** - generate rough algorithm before action loop. Source: Beyond ReAct (agentic.md)
+    - ![](../photos_raw/organized/day3_jan22/PXL_20260122_050839212.jpg)
   - **Diagonal plans** - more detail near-term, loose later. Reusable beyond diffusion. Source: Temporal Diffusion (other.md)
+    - ![](../photos_raw/organized/day5_jan24/PXL_20260124_053951751.jpg)
   - **Auto-curriculum learning** - agent specifies subtasks if main task too hard. Source: Peter Stone keynote (talks)
+    - ![](../photos_raw/organized/day3_jan22/PXL_20260122_062544650.jpg)
   - **Dynamic plans for long agents** - initial tasks = exploration, rest emerges. Source: misc notes (talks)
 
 - memory
   - **Save intent alongside raw data** - improves retrieval. Source: MemGuide (agentic.md)
+    - ![](../photos_raw/organized/day5_jan24/PXL_20260124_040512608.jpg)
 
 - loop/iteration
   - **Git-like rollbacks crucial** - don't just go forward always. Source: RCAFlow (agentic.md)
+    - ![](../photos_raw/organized/day6_jan25/PXL_20260125_052705658.jpg)
 
 ## Multiagent
 
 - why multiagent > agent
   - **Scalable Graph Reasoning** - divide & conquer with subagent per node, exchange messages with neighbors, doesn't degrade on 1k+ nodes. Source: agentic.md
+    - ![](../photos_raw/organized/day1_jan20/PXL_20260120_035043385.jpg)
   - **Personality-based agents boost collaboration** - Big 5 + socratic principles. Source: MAPS (agentic.md)
+    - ![](../photos_raw/organized/day6_jan25/PXL_20260125_051655311.jpg)
     - Multi-agent roles increase diversity → more diverse and higher quality ideas. Source: Beyond Brainstorming
     - Model specialization in teams - models may have different expertise (med vs math). Source: MAS oral
 - topology
   - **Agreement/disagreement affects team productivity** - cluster by alignment via 1-1 chats. Source: MAS oral (talks)
   - **Identify weakest subagent and optimize** - LLM determines which to remove/improve. Source: HiveMind (agentic.md)
+    - ![](../photos_raw/organized/day4_jan23/PXL_20260123_044917393.jpg)
 
 ### Tasks
 
 - **Survey generation still below human level**
   - Agentic survey generation doesn't match human quality yet
   - Source: AI4Research workshop, talk 2 (talks_and_sessions.md)
+  - ![](../photos_raw/organized/day7_jan26/PXL_20260126_014911888.jpg)
 
 - **Long agent tasks have systematic mistakes**
   - Models make stupid systematic mistakes on longer tasks even with reflection/checking
   - Open question with no clear answer yet
   - Source: AI4Research workshop open questions (talks_and_sessions.md)
+  - ![](../photos_raw/organized/day7_jan26/PXL_20260126_012821569.jpg)
 
 ### Open questions
 
@@ -98,13 +111,18 @@
 ### Useful agentic capabilities
 
 - **Dynamic communication strategies** - loops shouldn't be rigid. Source: May Fung talk (talks)
+  - ![](../photos_raw/organized/day1_jan20/PXL_20260120_061750129.jpg)
 - **Boredom/retention modeling** - 2-line model > 1-line. Useful for games, long interactions. Source: Learning User Boredom (agentic.md)
+  - ![](../photos_raw/organized/day7_jan26/PXL_20260126_031736863.MP.jpg)
 - **Specialist subagents** - very good at their thing, learn in-context. Related to Ilya mention. Source: misc notes (talks)
 - **Human desires and fears dimension** - important for education/motivation, any human-facing system. Source: Squirrel AI keynote
+  - ![](../photos_raw/organized/day6_jan25/PXL_20260125_061750461.jpg)
 - **New agent per new issue** - add agent when new direction identified, merge similar later. Source: May Fung talk
 
 ### Centaurus systems
 
 - **Centaurus collapse** - don't degrade into slop you don't understand. Source: Centaurus keynote (talks)
+  - ![](../photos_raw/organized/day7_jan26/PXL_20260126_082824689.MP.jpg)
 - **Minimize human review buffer** - for overnight experiments. Source: AI4Research (talks)
+  - ![](../photos_raw/organized/day7_jan26/PXL_20260126_012904485.jpg)
 - **Proactiveness tradeoffs** - agent takes initiative vs just reacts. Source: May Fung talk (talks)
